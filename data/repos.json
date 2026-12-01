@@ -154,7 +154,7 @@
   "first_seen": "2026-11-18",
   "homepage": "https://clianything.cc/",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 59355,
   "status": "actief",
   "topics": [],
@@ -223,6 +223,11 @@
     "2026-11-30",
     3,
     724
+   ],
+   [
+    "2026-12-01",
+    3,
+    617
    ]
   ]
  },
@@ -401,7 +406,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://opensre.com",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 12914,
   "status": "actief",
   "topics": [
@@ -474,6 +479,11 @@
     "2026-11-30",
     13,
     319
+   ],
+   [
+    "2026-12-01",
+    13,
+    316
    ]
   ]
  },
@@ -482,7 +492,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://gd.xychr.com/",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 12298,
   "status": "actief",
   "topics": [
@@ -555,6 +565,11 @@
     "2026-11-30",
     15,
     815
+   ],
+   [
+    "2026-12-01",
+    15,
+    826
    ]
   ]
  },
@@ -973,7 +988,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://diagramdesign.dev",
   "language": "HTML",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 68369,
   "status": "actief",
   "topics": [
@@ -1046,6 +1061,11 @@
     "2026-11-30",
     9,
     685
+   ],
+   [
+    "2026-12-01",
+    9,
+    893
    ]
   ]
  },
@@ -1074,7 +1094,7 @@
   "description": "Cursor plugin specification and official plugins",
   "first_seen": "2026-11-17",
   "language": "TypeScript",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 16751,
   "status": "actief",
   "topics": [],
@@ -1148,6 +1168,11 @@
     "2026-11-30",
     5,
     249
+   ],
+   [
+    "2026-12-01",
+    5,
+    231
    ]
   ]
  },
@@ -1220,7 +1245,7 @@
   "first_seen": "2026-11-16",
   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 7062,
   "status": "actief",
   "topics": [
@@ -1308,15 +1333,20 @@
     "2026-11-30",
     1,
     1514
+   ],
+   [
+    "2026-12-01",
+    1,
+    1590
    ]
   ]
  },
  "firecrawl/firecrawl": {
-  "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "first_seen": "2026-11-19",
   "homepage": "https://firecrawl.dev",
   "language": "TypeScript",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 203595,
   "status": "actief",
   "topics": [
@@ -1389,6 +1419,11 @@
     "2026-11-30",
     6,
     796
+   ],
+   [
+    "2026-12-01",
+    6,
+    814
    ]
   ]
  },
@@ -1494,7 +1529,7 @@
   "first_seen": "2026-11-16",
   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
   "language": "TypeScript",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 9577,
   "status": "actief",
   "topics": [],
@@ -1573,6 +1608,11 @@
     "2026-11-30",
     11,
     571
+   ],
+   [
+    "2026-12-01",
+    11,
+    468
    ]
   ]
  },
@@ -1672,7 +1712,7 @@
   "first_seen": "2026-11-17",
   "homepage": "https://jingyaogong.github.io/minimind",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 65689,
   "status": "actief",
   "topics": [
@@ -1744,6 +1784,11 @@
     "2026-11-30",
     4,
     683
+   ],
+   [
+    "2026-12-01",
+    4,
+    696
    ]
   ]
  },
@@ -1994,7 +2039,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://mjmirza.github.io/app-store-compliance/",
   "language": "Shell",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 1509,
   "status": "actief",
   "topics": [
@@ -2067,6 +2112,11 @@
     "2026-11-30",
     12,
     539
+   ],
+   [
+    "2026-12-01",
+    12,
+    569
    ]
   ]
  },
@@ -2074,7 +2124,7 @@
   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
   "first_seen": "2026-11-16",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 67825,
   "status": "actief",
   "topics": [
@@ -2162,6 +2212,11 @@
     "2026-11-30",
     10,
     768
+   ],
+   [
+    "2026-12-01",
+    10,
+    754
    ]
   ]
  },
@@ -2196,7 +2251,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://nginx.org/",
   "language": "C",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 32232,
   "status": "actief",
   "topics": [
@@ -2269,6 +2324,11 @@
     "2026-11-30",
     7,
     145
+   ],
+   [
+    "2026-12-01",
+    7,
+    145
    ]
   ]
  },
@@ -2332,7 +2392,7 @@
   "description": "An agentic skills framework & software development methodology that works.",
   "first_seen": "2026-11-17",
   "language": "Shell",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 318985,
   "status": "actief",
   "topics": [
@@ -2415,6 +2475,11 @@
     "2026-11-30",
     2,
     910
+   ],
+   [
+    "2026-12-01",
+    2,
+    1020
    ]
   ]
  },
@@ -2464,7 +2529,7 @@
   "first_seen": "2026-11-18",
   "homepage": "https://docs.openvino.ai",
   "language": "C++",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 11222,
   "status": "actief",
   "topics": [
@@ -2542,6 +2607,11 @@
     "2026-11-30",
     8,
     144
+   ],
+   [
+    "2026-12-01",
+    8,
+    165
    ]
   ]
  },
@@ -2834,7 +2904,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://affine.pro",
   "language": "TypeScript",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 74821,
   "status": "actief",
   "topics": [
@@ -2907,6 +2977,11 @@
     "2026-11-30",
     14,
     535
+   ],
+   [
+    "2026-12-01",
+    14,
+    489
    ]
   ]
  },
@@ -3069,7 +3144,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "stars_first": 10897,
   "status": "actief",
   "topics": [
@@ -3142,6 +3217,11 @@
     "2026-11-30",
     16,
     737
+   ],
+   [
+    "2026-12-01",
+    16,
+    796
    ]
   ]
  }
