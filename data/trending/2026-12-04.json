@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-04",
+ "fetched_at": "2026-12-04T06:07+01:00",
+ "items": [
+  {
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "forks": 3384,
+   "language": "Python",
+   "rank": 1,
+   "repo": "elementalsouls/Claude-BugHunter",
+   "stars": 34660,
+   "stars_today": 1422
+  },
+  {
+   "description": "An agentic skills framework & software development methodology that works.",
+   "forks": 29744,
+   "language": "Shell",
+   "rank": 2,
+   "repo": "obra/superpowers",
+   "stars": 332378,
+   "stars_today": 904
+  },
+  {
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "forks": 6628,
+   "language": "Python",
+   "rank": 3,
+   "repo": "HKUDS/CLI-Anything",
+   "stars": 70670,
+   "stars_today": 585
+  },
+  {
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "forks": 9985,
+   "language": "Python",
+   "rank": 4,
+   "repo": "jingyaogong/minimind",
+   "stars": 75386,
+   "stars_today": 513
+  },
+  {
+   "description": "Cursor plugin specification and official plugins",
+   "forks": 2539,
+   "language": "TypeScript",
+   "rank": 5,
+   "repo": "cursor/plugins",
+   "stars": 21436,
+   "stars_today": 290
+  },
+  {
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "forks": 11544,
+   "language": "TypeScript",
+   "rank": 6,
+   "repo": "firecrawl/firecrawl",
+   "stars": 216425,
+   "stars_today": 966
+  },
+  {
+   "description": "The official NGINX Open Source repository.",
+   "forks": 8697,
+   "language": "C",
+   "rank": 7,
+   "repo": "nginx/nginx",
+   "stars": 34379,
+   "stars_today": 119
+  },
+  {
+   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "forks": 4055,
+   "language": "C++",
+   "rank": 8,
+   "repo": "openvinotoolkit/openvino",
+   "stars": 13771,
+   "stars_today": 126
+  },
+  {
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "forks": 5482,
+   "language": "HTML",
+   "rank": 9,
+   "repo": "cathrynlavery/diagram-design",
+   "stars": 78702,
+   "stars_today": 759
+  },
+  {
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "forks": 7404,
+   "language": "Python",
+   "rank": 10,
+   "repo": "mvanhorn/last30days-skill",
+   "stars": 80346,
+   "stars_today": 689
+  },
+  {
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "forks": 1849,
+   "language": "TypeScript",
+   "rank": 11,
+   "repo": "google-labs-code/stitch-skills",
+   "stars": 16220,
+   "stars_today": 490
+  },
+  {
+   "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "forks": 895,
+   "language": "Shell",
+   "rank": 12,
+   "repo": "mjmirza/app-store-compliance",
+   "stars": 11029,
+   "stars_today": 402
+  },
+  {
+   "description": "The open-source agent for CI/CD reliability.",
+   "forks": 2433,
+   "language": "Python",
+   "rank": 13,
+   "repo": "Tracer-Cloud/opensre",
+   "stars": 18085,
+   "stars_today": 365
+  },
+  {
+   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "forks": 6181,
+   "language": "TypeScript",
+   "rank": 14,
+   "repo": "toeverything/AFFiNE",
+   "stars": 82222,
+   "stars_today": 446
+  },
+  {
+   "description": "The only downloader you need. 下载器的集大成者。",
+   "forks": 1723,
+   "language": "Python",
+   "rank": 15,
+   "repo": "XiaoYouChR/Ghost-Downloader-3",
+   "stars": 24408,
+   "stars_today": 833
+  },
+  {
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "forks": 2996,
+   "language": "Python",
+   "rank": 16,
+   "repo": "zhouxiaoka/autoclip",
+   "stars": 21723,
+   "stars_today": 694
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
