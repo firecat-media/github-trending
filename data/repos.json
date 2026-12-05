@@ -3,7 +3,7 @@
   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
   "first_seen": "2026-11-12",
   "language": "Python",
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-05",
   "stars_first": 68880,
   "status": "actief",
   "topics": [],
@@ -12,6 +12,37 @@
     "2026-11-12",
     12,
     636
+   ],
+   [
+    "2026-12-05",
+    10,
+    388
+   ]
+  ]
+ },
+ "ArnasDon/wacrm": {
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "first_seen": "2026-12-05",
+  "homepage": "https://wacrm.tech",
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "stars_first": 3085,
+  "status": "actief",
+  "topics": [
+   "crm",
+   "nextjs",
+   "no-code",
+   "sales-pipeline",
+   "self-hosted",
+   "shared-inbox",
+   "supabase",
+   "typescript"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    14,
+    156
    ]
   ]
  },
@@ -20,7 +51,7 @@
   "first_seen": "2026-11-13",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "language": "TypeScript",
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-05",
   "stars_first": 55219,
   "status": "actief",
   "topics": [
@@ -53,6 +84,11 @@
     "2026-11-16",
     13,
     837
+   ],
+   [
+    "2026-12-05",
+    12,
+    346
    ]
   ]
  },
@@ -241,6 +277,32 @@
    ]
   ]
  },
+ "Infisical/infisical": {
+  "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "first_seen": "2026-12-05",
+  "homepage": "https://infisical.com",
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "stars_first": 31636,
+  "status": "actief",
+  "topics": [
+   "environment-variables",
+   "secret-management",
+   "secrets",
+   "security",
+   "open-source",
+   "secret-manager",
+   "postgres",
+   "security-tools"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    1,
+    513
+   ]
+  ]
+ },
  "JuliusBrussee/caveman": {
   "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
   "first_seen": "2026-11-15",
@@ -321,6 +383,22 @@
     "2026-11-18",
     6,
     869
+   ]
+  ]
+ },
+ "Niko1221/Strata": {
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "first_seen": "2026-12-05",
+  "language": "C++",
+  "last_seen": "2026-12-05",
+  "stars_first": 51501,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-05",
+    6,
+    787
    ]
   ]
  },
@@ -504,6 +582,32 @@
     "2026-12-04",
     13,
     365
+   ]
+  ]
+ },
+ "VoltAgent/awesome-design-md": {
+  "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+  "first_seen": "2026-12-05",
+  "homepage": "https://getdesign.md/design-md-pro",
+  "language": null,
+  "last_seen": "2026-12-05",
+  "stars_first": 134086,
+  "status": "actief",
+  "topics": [
+   "awesome-list",
+   "design-md",
+   "design-system",
+   "landing-page",
+   "design-tokens",
+   "figma",
+   "vibe-coding",
+   "vibe-design"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    13,
+    687
    ]
   ]
  },
@@ -992,6 +1096,29 @@
    ]
   ]
  },
+ "bitcoin/bitcoin": {
+  "description": "Bitcoin Core integration/staging tree",
+  "first_seen": "2026-12-05",
+  "homepage": "https://bitcoincore.org/en/download",
+  "language": "C++",
+  "last_seen": "2026-12-05",
+  "stars_first": 91181,
+  "status": "actief",
+  "topics": [
+   "bitcoin",
+   "c-plus-plus",
+   "p2p",
+   "cryptocurrency",
+   "cryptography"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    5,
+    309
+   ]
+  ]
+ },
  "block/buzz": {
   "description": "A hive mind communication platform",
   "first_seen": "2026-11-13",
@@ -1134,7 +1261,7 @@
   "description": "Cursor plugin specification and official plugins",
   "first_seen": "2026-11-17",
   "language": "TypeScript",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-05",
   "stars_first": 16751,
   "status": "actief",
   "topics": [],
@@ -1223,6 +1350,11 @@
     "2026-12-04",
     5,
     290
+   ],
+   [
+    "2026-12-05",
+    8,
+    276
    ]
   ]
  },
@@ -1401,6 +1533,23 @@
    ]
   ]
  },
+ "figma/mcp-server-guide": {
+  "description": "A guide on how to use the Figma MCP server",
+  "first_seen": "2026-12-05",
+  "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "stars_first": 2300,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-05",
+    11,
+    7
+   ]
+  ]
+ },
  "firecrawl/firecrawl": {
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "first_seen": "2026-11-19",
@@ -1554,7 +1703,7 @@
   "first_seen": "2026-11-12",
   "homepage": "https://llama.app",
   "language": "C++",
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-05",
   "stars_first": 134255,
   "status": "actief",
   "topics": [
@@ -1565,6 +1714,11 @@
     "2026-11-12",
     13,
     162
+   ],
+   [
+    "2026-12-05",
+    7,
+    169
    ]
   ]
  },
@@ -1901,6 +2055,30 @@
    ]
   ]
  },
+ "jundot/omlx": {
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "first_seen": "2026-12-05",
+  "homepage": "https://omlx.ai",
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "stars_first": 24326,
+  "status": "actief",
+  "topics": [
+   "apple-silicon",
+   "inference-server",
+   "llm",
+   "macos",
+   "mlx",
+   "openai-api"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    2,
+    75
+   ]
+  ]
+ },
  "kajisho5/ffmpeg-skill": {
   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "first_seen": "2026-11-16",
@@ -1994,7 +2172,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-11-10",
+  "last_seen": "2026-12-05",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -2013,6 +2191,11 @@
     "2026-11-10",
     12,
     1223
+   ],
+   [
+    "2026-12-05",
+    4,
+    1117
    ]
   ]
  },
@@ -3039,6 +3222,32 @@
    ]
   ]
  },
+ "thesysdev/openui": {
+  "description": "The Open Standard for Generative UI",
+  "first_seen": "2026-12-05",
+  "homepage": "https://www.openui.com",
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "stars_first": 17736,
+  "status": "actief",
+  "topics": [
+   "agents",
+   "generative-ui",
+   "ai",
+   "agent",
+   "javascript",
+   "llm",
+   "ag-ui",
+   "langchain"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    9,
+    969
+   ]
+  ]
+ },
  "toeverything/AFFiNE": {
   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
   "first_seen": "2026-11-19",
@@ -3183,6 +3392,32 @@
    ]
   ]
  },
+ "unslothai/unsloth": {
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "first_seen": "2026-12-05",
+  "homepage": "https://unsloth.ai/docs",
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "stars_first": 80983,
+  "status": "actief",
+  "topics": [
+   "fine-tuning",
+   "llama",
+   "llms",
+   "gemma",
+   "unsloth",
+   "llm",
+   "deepseek",
+   "text-to-speech"
+  ],
+  "trending": [
+   [
+    "2026-12-05",
+    3,
+    175
+   ]
+  ]
+ },
  "vercel-labs/agent-browser": {
   "description": "Browser automation CLI for AI agents",
   "first_seen": "2026-11-07",
@@ -3292,7 +3527,7 @@
  "zhouxiaoka/autoclip": {
   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
   "first_seen": "2026-11-19",
-  "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
+  "homepage": "https://autoclip.tv/",
   "language": "Python",
   "last_seen": "2026-12-04",
   "stars_first": 10897,
