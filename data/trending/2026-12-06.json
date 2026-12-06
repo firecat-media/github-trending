@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-06",
+ "fetched_at": "2026-12-06T14:16+01:00",
+ "items": [
+  {
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "forks": 6085,
+   "language": "C++",
+   "rank": 1,
+   "repo": "Niko1221/Strata",
+   "stars": 52762,
+   "stars_today": 1171
+  },
+  {
+   "description": "Bitcoin Core integration/staging tree",
+   "forks": 39677,
+   "language": "C++",
+   "rank": 2,
+   "repo": "bitcoin/bitcoin",
+   "stars": 91457,
+   "stars_today": 276
+  },
+  {
+   "description": "",
+   "forks": 3057,
+   "language": "Python",
+   "rank": 3,
+   "repo": "andrewyng/openworker",
+   "stars": 21079,
+   "stars_today": 423
+  },
+  {
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "forks": 2371,
+   "language": "Python",
+   "rank": 4,
+   "repo": "jundot/omlx",
+   "stars": 24614,
+   "stars_today": 307
+  },
+  {
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "forks": 2744,
+   "language": "TypeScript",
+   "rank": 5,
+   "repo": "Infisical/infisical",
+   "stars": 32305,
+   "stars_today": 702
+  },
+  {
+   "description": "Chrome DevTools for coding agents",
+   "forks": 5058,
+   "language": "TypeScript",
+   "rank": 6,
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 61183,
+   "stars_today": 405
+  },
+  {
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "forks": 13895,
+   "language": "Python",
+   "rank": 7,
+   "repo": "debpalash/VoiceStudio",
+   "stars": 123900,
+   "stars_today": 756
+  },
+  {
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "forks": 575,
+   "language": "Python",
+   "rank": 8,
+   "repo": "RinDig/icm-architect",
+   "stars": 6686,
+   "stars_today": 2810
+  },
+  {
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "forks": 7689,
+   "language": "Python",
+   "rank": 9,
+   "repo": "unslothai/unsloth",
+   "stars": 81453,
+   "stars_today": 476
+  },
+  {
+   "description": "The Open Standard for Generative UI",
+   "forks": 1367,
+   "language": "TypeScript",
+   "rank": 10,
+   "repo": "thesysdev/openui",
+   "stars": 18783,
+   "stars_today": 1055
+  },
+  {
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "forks": 7392,
+   "language": "TypeScript",
+   "rank": 11,
+   "repo": "ArnasDon/wacrm",
+   "stars": 3421,
+   "stars_today": 357
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
