@@ -51,12 +51,38 @@
    ]
   ]
  },
+ "BitterSecurity/Decepticon": {
+  "description": "Autonomous Hacking Agent for Red Team",
+  "first_seen": "2026-12-07",
+  "homepage": "https://decepticon.red",
+  "language": "Python",
+  "last_seen": "2026-12-07",
+  "stars_first": 8290,
+  "status": "actief",
+  "topics": [
+   "agent",
+   "ai",
+   "cybersecurity",
+   "hacking",
+   "langchain",
+   "langgraph",
+   "llm",
+   "generative-ai"
+  ],
+  "trending": [
+   [
+    "2026-12-07",
+    16,
+    751
+   ]
+  ]
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
   "description": "Chrome DevTools for coding agents",
   "first_seen": "2026-11-13",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "language": "TypeScript",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 55219,
   "status": "actief",
   "topics": [
@@ -99,6 +125,11 @@
     "2026-12-06",
     6,
     405
+   ],
+   [
+    "2026-12-07",
+    13,
+    432
    ]
   ]
  },
@@ -292,7 +323,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://infisical.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 31636,
   "status": "actief",
   "topics": [
@@ -315,6 +346,11 @@
     "2026-12-06",
     5,
     702
+   ],
+   [
+    "2026-12-07",
+    5,
+    582
    ]
   ]
  },
@@ -405,7 +441,7 @@
   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "first_seen": "2026-12-05",
   "language": "C++",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 51501,
   "status": "actief",
   "topics": [],
@@ -419,6 +455,11 @@
     "2026-12-06",
     1,
     1171
+   ],
+   [
+    "2026-12-07",
+    2,
+    2847
    ]
   ]
  },
@@ -457,7 +498,7 @@
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
   "first_seen": "2026-12-06",
   "language": "Python",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 6686,
   "status": "actief",
   "topics": [],
@@ -466,6 +507,11 @@
     "2026-12-06",
     8,
     2810
+   ],
+   [
+    "2026-12-07",
+    1,
+    1292
    ]
   ]
  },
@@ -1103,6 +1149,30 @@
    ]
   ]
  },
+ "avelino/awesome-go": {
+  "description": "A curated list of awesome Go frameworks, libraries and software",
+  "first_seen": "2026-12-07",
+  "homepage": "https://awesome-go.com",
+  "language": "Go",
+  "last_seen": "2026-12-07",
+  "stars_first": 198047,
+  "status": "actief",
+  "topics": [
+   "golang",
+   "golang-library",
+   "go",
+   "awesome",
+   "awesome-list",
+   "hacktoberfest"
+  ],
+  "trending": [
+   [
+    "2026-12-07",
+    14,
+    210
+   ]
+  ]
+ },
  "backnotprop/plannotator": {
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
   "first_seen": "2026-11-13",
@@ -1154,7 +1224,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://bitcoincore.org/en/download",
   "language": "C++",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 91181,
   "status": "actief",
   "topics": [
@@ -1174,6 +1244,11 @@
     "2026-12-06",
     2,
     276
+   ],
+   [
+    "2026-12-07",
+    3,
+    573
    ]
   ]
  },
@@ -1423,7 +1498,7 @@
   "language": "Python",
   "last_seen": "2026-12-06",
   "stars_first": 123900,
-  "status": "actief",
+  "status": "niet gevonden",
   "topics": [
    "tts",
    "voice-cloning",
@@ -1730,6 +1805,32 @@
    ]
   ]
  },
+ "flectar/mail": {
+  "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+  "first_seen": "2026-12-07",
+  "homepage": "http://flectar.com/mail/",
+  "language": "Rust",
+  "last_seen": "2026-12-07",
+  "stars_first": 2654,
+  "status": "actief",
+  "topics": [
+   "android",
+   "caldav",
+   "calendar",
+   "contacts",
+   "cross-platform",
+   "desktop-app",
+   "email",
+   "email-client"
+  ],
+  "trending": [
+   [
+    "2026-12-07",
+    11,
+    268
+   ]
+  ]
+ },
  "garrytan/gbrain": {
   "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
   "first_seen": "2026-11-09",
@@ -2025,6 +2126,48 @@
    ]
   ]
  },
+ "jackwener/OpenCLI": {
+  "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+  "first_seen": "2026-12-07",
+  "homepage": "https://opencli.info/",
+  "language": "JavaScript",
+  "last_seen": "2026-12-07",
+  "stars_first": 32012,
+  "status": "actief",
+  "topics": [
+   "ai-agent",
+   "ai-agents",
+   "ai-tools",
+   "cli",
+   "browser-automation",
+   "browser-use",
+   "playwright"
+  ],
+  "trending": [
+   [
+    "2026-12-07",
+    12,
+    138
+   ]
+  ]
+ },
+ "jesdga95/basalt": {
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "first_seen": "2026-12-07",
+  "homepage": "https://basalt.jgulfo.com",
+  "language": "C++",
+  "last_seen": "2026-12-07",
+  "stars_first": 3851,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-07",
+    6,
+    304
+   ]
+  ]
+ },
  "jingyaogong/minimind": {
   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
   "first_seen": "2026-11-17",
@@ -2144,7 +2287,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://omlx.ai",
   "language": "Python",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 24326,
   "status": "actief",
   "topics": [
@@ -2165,6 +2308,11 @@
     "2026-12-06",
     4,
     307
+   ],
+   [
+    "2026-12-07",
+    9,
+    305
    ]
   ]
  },
@@ -2227,6 +2375,43 @@
     "2026-11-15",
     11,
     352
+   ]
+  ]
+ },
+ "lukasz-madon/awesome-remote-job": {
+  "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+  "first_seen": "2026-12-07",
+  "language": null,
+  "last_seen": "2026-12-07",
+  "stars_first": 53732,
+  "status": "actief",
+  "topics": [
+   "awesome-list",
+   "awesome",
+   "list"
+  ],
+  "trending": [
+   [
+    "2026-12-07",
+    10,
+    1076
+   ]
+  ]
+ },
+ "magnitudedev/magnitude": {
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "first_seen": "2026-12-07",
+  "homepage": "https://magnitude.dev",
+  "language": "Rust",
+  "last_seen": "2026-12-07",
+  "stars_first": 11273,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-07",
+    7,
+    1026
    ]
   ]
  },
@@ -3316,7 +3501,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://www.openui.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 17736,
   "status": "actief",
   "topics": [
@@ -3339,6 +3524,11 @@
     "2026-12-06",
     10,
     1055
+   ],
+   [
+    "2026-12-07",
+    4,
+    1306
    ]
   ]
  },
@@ -3486,12 +3676,38 @@
    ]
   ]
  },
+ "tt-a1i/archify": {
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "first_seen": "2026-12-07",
+  "homepage": "https://archify.si",
+  "language": "JavaScript",
+  "last_seen": "2026-12-07",
+  "stars_first": 105028,
+  "status": "actief",
+  "topics": [
+   "architecture-diagram",
+   "developer-tools",
+   "system-design",
+   "agent-skills",
+   "codex",
+   "opencode",
+   "deepseek-harness",
+   "dsh-plugin"
+  ],
+  "trending": [
+   [
+    "2026-12-07",
+    15,
+    713
+   ]
+  ]
+ },
  "unslothai/unsloth": {
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "first_seen": "2026-12-05",
   "homepage": "https://unsloth.ai",
   "language": "Python",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "stars_first": 80983,
   "status": "actief",
   "topics": [
@@ -3514,6 +3730,11 @@
     "2026-12-06",
     9,
     476
+   ],
+   [
+    "2026-12-07",
+    8,
+    483
    ]
   ]
  },
