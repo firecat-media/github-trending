@@ -56,7 +56,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -74,6 +74,11 @@
     "2026-12-07",
     16,
     751
+   ],
+   [
+    "2026-12-08",
+    12,
+    713
    ]
   ]
  },
@@ -82,7 +87,7 @@
   "first_seen": "2026-11-13",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "language": "TypeScript",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 55219,
   "status": "actief",
   "topics": [
@@ -130,6 +135,11 @@
     "2026-12-07",
     13,
     432
+   ],
+   [
+    "2026-12-08",
+    1,
+    400
    ]
   ]
  },
@@ -498,7 +508,7 @@
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
   "first_seen": "2026-12-06",
   "language": "Python",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 6686,
   "status": "actief",
   "topics": [],
@@ -512,6 +522,11 @@
     "2026-12-07",
     1,
     1292
+   ],
+   [
+    "2026-12-08",
+    3,
+    1704
    ]
   ]
  },
@@ -976,7 +991,7 @@
   "first_seen": "2026-12-06",
   "homepage": "http://openworker.com",
   "language": "Python",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-08",
   "stars_first": 21079,
   "status": "actief",
   "topics": [],
@@ -985,6 +1000,11 @@
     "2026-12-06",
     3,
     423
+   ],
+   [
+    "2026-12-08",
+    21,
+    241
    ]
   ]
  },
@@ -1498,7 +1518,7 @@
   "language": "Python",
   "last_seen": "2026-12-06",
   "stars_first": 123900,
-  "status": "niet gevonden",
+  "status": "actief",
   "topics": [
    "tts",
    "voice-cloning",
@@ -1578,6 +1598,27 @@
     "2026-11-08",
     15,
     123
+   ]
+  ]
+ },
+ "elastic/elasticsearch": {
+  "description": "Free and Open Source, Distributed, RESTful Search Engine",
+  "first_seen": "2026-12-08",
+  "homepage": "https://www.elastic.co/products/elasticsearch",
+  "language": "Java",
+  "last_seen": "2026-12-08",
+  "stars_first": 79031,
+  "status": "actief",
+  "topics": [
+   "elasticsearch",
+   "java",
+   "search-engine"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    9,
+    40
    ]
   ]
  },
@@ -1831,6 +1872,30 @@
    ]
   ]
  },
+ "fluxcd/flux2": {
+  "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+  "first_seen": "2026-12-08",
+  "homepage": "https://fluxcd.io",
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "stars_first": 8621,
+  "status": "actief",
+  "topics": [
+   "gitops-toolkit",
+   "gitops",
+   "continuous-delivery",
+   "kubernetes",
+   "kustomize",
+   "helm"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    6,
+    5
+   ]
+  ]
+ },
  "garrytan/gbrain": {
   "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
   "first_seen": "2026-11-09",
@@ -1904,6 +1969,32 @@
     "2026-12-05",
     7,
     169
+   ]
+  ]
+ },
+ "goharbor/harbor": {
+  "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+  "first_seen": "2026-12-08",
+  "homepage": "https://goharbor.io",
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "stars_first": 29935,
+  "status": "actief",
+  "topics": [
+   "cncf",
+   "container",
+   "registry",
+   "helm",
+   "cloud-native",
+   "containers",
+   "docker",
+   "kubernetes"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    15,
+    22
    ]
   ]
  },
@@ -2090,6 +2181,53 @@
    ]
   ]
  },
+ "grafana/loki": {
+  "description": "Like Prometheus, but for logs.",
+  "first_seen": "2026-12-08",
+  "homepage": "https://grafana.com/oss/loki",
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "stars_first": 29445,
+  "status": "actief",
+  "topics": [
+   "loki",
+   "grafana",
+   "prometheus",
+   "logging",
+   "cloudnative",
+   "hacktoberfest"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    19,
+    28
+   ]
+  ]
+ },
+ "helm/helm": {
+  "description": "The Kubernetes Package Manager",
+  "first_seen": "2026-12-08",
+  "homepage": "https://helm.sh",
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "stars_first": 30673,
+  "status": "actief",
+  "topics": [
+   "cncf",
+   "chart",
+   "kubernetes",
+   "helm",
+   "charts"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    2,
+    17
+   ]
+  ]
+ },
  "homeassistant-ai/ha-mcp": {
   "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
   "first_seen": "2026-11-09",
@@ -2127,11 +2265,11 @@
   ]
  },
  "jackwener/OpenCLI": {
-  "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+  "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
   "first_seen": "2026-12-07",
   "homepage": "https://opencli.info/",
   "language": "JavaScript",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 32012,
   "status": "actief",
   "topics": [
@@ -2141,13 +2279,19 @@
    "cli",
    "browser-automation",
    "browser-use",
-   "playwright"
+   "playwright",
+   "agent-browser"
   ],
   "trending": [
    [
     "2026-12-07",
     12,
     138
+   ],
+   [
+    "2026-12-08",
+    20,
+    576
    ]
   ]
  },
@@ -2156,7 +2300,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://basalt.jgulfo.com",
   "language": "C++",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 3851,
   "status": "actief",
   "topics": [],
@@ -2165,6 +2309,11 @@
     "2026-12-07",
     6,
     304
+   ],
+   [
+    "2026-12-08",
+    17,
+    616
    ]
   ]
  },
@@ -2403,7 +2552,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://magnitude.dev",
   "language": "Rust",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 11273,
   "status": "actief",
   "topics": [],
@@ -2412,6 +2561,11 @@
     "2026-12-07",
     7,
     1026
+   ],
+   [
+    "2026-12-08",
+    11,
+    1416
    ]
   ]
  },
@@ -2914,7 +3068,7 @@
   "first_seen": "2026-11-12",
   "homepage": "https://nodejs.org",
   "language": "JavaScript",
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-08",
   "stars_first": 123503,
   "status": "actief",
   "topics": [
@@ -2932,6 +3086,11 @@
     "2026-11-12",
     8,
     133
+   ],
+   [
+    "2026-12-08",
+    10,
+    79
    ]
   ]
  },
@@ -3228,12 +3387,38 @@
    ]
   ]
  },
+ "prettier/prettier": {
+  "description": "Prettier is an opinionated code formatter.",
+  "first_seen": "2026-12-08",
+  "homepage": "https://prettier.io",
+  "language": "JavaScript",
+  "last_seen": "2026-12-08",
+  "stars_first": 52570,
+  "status": "actief",
+  "topics": [
+   "formatter",
+   "printer",
+   "prettier",
+   "ast",
+   "javascript",
+   "flow",
+   "typescript",
+   "css"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    5,
+    17
+   ]
+  ]
+ },
  "prometheus/prometheus": {
   "description": "The Prometheus monitoring system and time series database.",
   "first_seen": "2026-11-07",
   "homepage": "https://prometheus.io/",
   "language": "Go",
-  "last_seen": "2026-11-08",
+  "last_seen": "2026-12-08",
   "stars_first": 67392,
   "status": "actief",
   "topics": [
@@ -3255,6 +3440,11 @@
     "2026-11-08",
     7,
     322
+   ],
+   [
+    "2026-12-08",
+    18,
+    42
    ]
   ]
  },
@@ -3275,6 +3465,30 @@
     "2026-11-18",
     20,
     52
+   ]
+  ]
+ },
+ "rancher/rancher": {
+  "description": "Complete container management platform",
+  "first_seen": "2026-12-08",
+  "homepage": "http://rancher.com",
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "stars_first": 26161,
+  "status": "actief",
+  "topics": [
+   "rancher",
+   "docker",
+   "kubernetes",
+   "orchestration",
+   "cattle",
+   "containers"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    14,
+    2
    ]
   ]
  },
@@ -3304,6 +3518,32 @@
    ]
   ]
  },
+ "rohitg00/ai-engineering-from-scratch": {
+  "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "first_seen": "2026-12-08",
+  "homepage": "https://aiengineeringfromscratch.com",
+  "language": "Python",
+  "last_seen": "2026-12-08",
+  "stars_first": 82235,
+  "status": "actief",
+  "topics": [
+   "agents",
+   "ai",
+   "ai-agents",
+   "ai-engineering",
+   "computer-vision",
+   "course",
+   "deep-learning",
+   "from-scratch"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    7,
+    219
+   ]
+  ]
+ },
  "ruvnet/RuView": {
   "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
   "first_seen": "2026-11-09",
@@ -3327,6 +3567,32 @@
     "2026-11-09",
     8,
     203
+   ]
+  ]
+ },
+ "ruvnet/ruflo": {
+  "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+  "first_seen": "2026-12-08",
+  "homepage": "https://cognitum.one/ruPro",
+  "language": "TypeScript",
+  "last_seen": "2026-12-08",
+  "stars_first": 83253,
+  "status": "actief",
+  "topics": [
+   "agent-memory",
+   "agent-orchestration",
+   "agentic-ai",
+   "agentic-workflow",
+   "ai-agents",
+   "autonomous-agents",
+   "claude",
+   "claude-code"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    4,
+    135
    ]
   ]
  },
@@ -3501,7 +3767,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://www.openui.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 17736,
   "status": "actief",
   "topics": [
@@ -3529,6 +3795,11 @@
     "2026-12-07",
     4,
     1306
+   ],
+   [
+    "2026-12-08",
+    8,
+    1182
    ]
   ]
  },
@@ -3707,7 +3978,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://unsloth.ai",
   "language": "Python",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "stars_first": 80983,
   "status": "actief",
   "topics": [
@@ -3735,6 +4006,11 @@
     "2026-12-07",
     8,
     483
+   ],
+   [
+    "2026-12-08",
+    13,
+    464
    ]
   ]
  },
@@ -3841,6 +4117,30 @@
     "2026-11-08",
     13,
     1114
+   ]
+  ]
+ },
+ "zeux/meshoptimizer": {
+  "description": "Mesh optimization library that makes meshes smaller and faster to render",
+  "first_seen": "2026-12-08",
+  "homepage": "https://meshoptimizer.org/",
+  "language": "C++",
+  "last_seen": "2026-12-08",
+  "stars_first": 9245,
+  "status": "actief",
+  "topics": [
+   "gpu",
+   "mesh-processing",
+   "optimization",
+   "compression",
+   "simplification",
+   "gltf"
+  ],
+  "trending": [
+   [
+    "2026-12-08",
+    16,
+    60
    ]
   ]
  },
