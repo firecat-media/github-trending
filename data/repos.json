@@ -56,7 +56,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -79,6 +79,11 @@
     "2026-12-08",
     12,
     713
+   ],
+   [
+    "2026-12-09",
+    3,
+    602
    ]
   ]
  },
@@ -87,7 +92,7 @@
   "first_seen": "2026-11-13",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "language": "TypeScript",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 55219,
   "status": "actief",
   "topics": [
@@ -140,6 +145,11 @@
     "2026-12-08",
     1,
     400
+   ],
+   [
+    "2026-12-09",
+    1,
+    577
    ]
   ]
  },
@@ -473,6 +483,32 @@
    ]
   ]
  },
+ "PurpleDoubleD/locally-uncensored": {
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "first_seen": "2026-12-09",
+  "homepage": "https://locallyuncensored.com",
+  "language": "TypeScript",
+  "last_seen": "2026-12-09",
+  "stars_first": 6082,
+  "status": "actief",
+  "topics": [
+   "ai-chat",
+   "image-generation",
+   "llm",
+   "local-ai",
+   "local-llm",
+   "privacy",
+   "self-hosted",
+   "uncensored"
+  ],
+  "trending": [
+   [
+    "2026-12-09",
+    8,
+    463
+   ]
+  ]
+ },
  "QwenLM/qwen-code": {
   "description": "An open-source AI coding agent that lives in your terminal.",
   "first_seen": "2026-11-12",
@@ -801,6 +837,26 @@
     "2026-12-04",
     15,
     833
+   ]
+  ]
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+  "first_seen": "2026-12-09",
+  "homepage": "https://mp.jobleap4u.com/",
+  "language": "CSS",
+  "last_seen": "2026-12-09",
+  "stars_first": 9547,
+  "status": "actief",
+  "topics": [
+   "awesome",
+   "jobleap"
+  ],
+  "trending": [
+   [
+    "2026-12-09",
+    12,
+    217
    ]
   ]
  },
@@ -1606,7 +1662,7 @@
   "first_seen": "2026-12-08",
   "homepage": "https://www.elastic.co/products/elasticsearch",
   "language": "Java",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 79031,
   "status": "actief",
   "topics": [
@@ -1619,6 +1675,11 @@
     "2026-12-08",
     9,
     40
+   ],
+   [
+    "2026-12-09",
+    13,
+    196
    ]
   ]
  },
@@ -1730,6 +1791,32 @@
     "2026-12-04",
     1,
     1422
+   ]
+  ]
+ },
+ "ethanplusai/sellbird": {
+  "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+  "first_seen": "2026-12-09",
+  "homepage": "https://sellbird.ai",
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "stars_first": 9581,
+  "status": "actief",
+  "topics": [
+   "ai-agent",
+   "autonomous-agent",
+   "claude",
+   "cold-email",
+   "prospecting",
+   "python",
+   "sales-automation",
+   "claude-code"
+  ],
+  "trending": [
+   [
+    "2026-12-09",
+    10,
+    241
    ]
   ]
  },
@@ -2228,6 +2315,28 @@
    ]
   ]
  },
+ "hindsightai/hindsight": {
+  "description": "Hindsight: Agent Memory That Learns",
+  "first_seen": "2026-12-09",
+  "homepage": "https://hindsight.ai/oss",
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "stars_first": 68174,
+  "status": "actief",
+  "topics": [
+   "agentic-ai",
+   "memory",
+   "agents",
+   "ai-memory"
+  ],
+  "trending": [
+   [
+    "2026-12-09",
+    5,
+    1563
+   ]
+  ]
+ },
  "homeassistant-ai/ha-mcp": {
   "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
   "first_seen": "2026-11-09",
@@ -2491,6 +2600,32 @@
    ]
   ]
  },
+ "langbot-app/LangBot": {
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "first_seen": "2026-12-09",
+  "homepage": "https://space.langbot.app/cloud",
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "stars_first": 20464,
+  "status": "actief",
+  "topics": [
+   "qq",
+   "openai",
+   "agent",
+   "llm",
+   "wechat",
+   "telegram",
+   "dify",
+   "discord"
+  ],
+  "trending": [
+   [
+    "2026-12-09",
+    9,
+    387
+   ]
+  ]
+ },
  "louislam/uptime-kuma": {
   "description": "A fancy self-hosted monitoring tool",
   "first_seen": "2026-11-13",
@@ -2552,7 +2687,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://magnitude.dev",
   "language": "Rust",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 11273,
   "status": "actief",
   "topics": [],
@@ -2566,6 +2701,11 @@
     "2026-12-08",
     11,
     1416
+   ],
+   [
+    "2026-12-09",
+    2,
+    1585
    ]
   ]
  },
@@ -2828,6 +2968,32 @@
     "2026-12-04",
     12,
     402
+   ]
+  ]
+ },
+ "mksglu/context-mode": {
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "first_seen": "2026-12-09",
+  "homepage": "https://contextmode.ai",
+  "language": "JavaScript",
+  "last_seen": "2026-12-09",
+  "stars_first": 35308,
+  "status": "actief",
+  "topics": [
+   "claude",
+   "claude-code",
+   "claude-code-plugins",
+   "mcp",
+   "skills",
+   "codex",
+   "copilot",
+   "opencode"
+  ],
+  "trending": [
+   [
+    "2026-12-09",
+    7,
+    175
    ]
   ]
  },
@@ -3473,7 +3639,7 @@
   "first_seen": "2026-12-08",
   "homepage": "http://rancher.com",
   "language": "Go",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 26161,
   "status": "actief",
   "topics": [
@@ -3489,6 +3655,11 @@
     "2026-12-08",
     14,
     2
+   ],
+   [
+    "2026-12-09",
+    11,
+    168
    ]
   ]
  },
@@ -3575,7 +3746,7 @@
   "first_seen": "2026-12-08",
   "homepage": "https://cognitum.one/ruPro",
   "language": "TypeScript",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 83253,
   "status": "actief",
   "topics": [
@@ -3593,6 +3764,11 @@
     "2026-12-08",
     4,
     135
+   ],
+   [
+    "2026-12-09",
+    6,
+    470
    ]
   ]
  },
@@ -3978,7 +4154,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://unsloth.ai",
   "language": "Python",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "stars_first": 80983,
   "status": "actief",
   "topics": [
@@ -4011,6 +4187,11 @@
     "2026-12-08",
     13,
     464
+   ],
+   [
+    "2026-12-09",
+    4,
+    344
    ]
   ]
  },
