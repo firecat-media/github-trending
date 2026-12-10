@@ -426,6 +426,27 @@
    ]
   ]
  },
+ "MiniMax-AI/minimax-code": {
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "first_seen": "2026-12-10",
+  "homepage": "https://code.minimax.cn/about",
+  "language": "TypeScript",
+  "last_seen": "2026-12-10",
+  "stars_first": 2923,
+  "status": "actief",
+  "topics": [
+   "coding-agents",
+   "harness",
+   "minimax"
+  ],
+  "trending": [
+   [
+    "2026-12-10",
+    10,
+    200
+   ]
+  ]
+ },
  "NVIDIA/SkillEvaluator": {
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
   "first_seen": "2026-11-16",
@@ -483,12 +504,38 @@
    ]
   ]
  },
+ "NousResearch/hermes-agent": {
+  "description": "The agent that grows with you",
+  "first_seen": "2026-12-10",
+  "homepage": "https://hermesagent.com",
+  "language": "Python",
+  "last_seen": "2026-12-10",
+  "stars_first": 270116,
+  "status": "actief",
+  "topics": [
+   "ai",
+   "ai-agent",
+   "ai-agents",
+   "llm",
+   "anthropic",
+   "chatgpt",
+   "claude",
+   "claude-code"
+  ],
+  "trending": [
+   [
+    "2026-12-10",
+    5,
+    376
+   ]
+  ]
+ },
  "PurpleDoubleD/locally-uncensored": {
   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
   "first_seen": "2026-12-09",
   "homepage": "https://locallyuncensored.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 6082,
   "status": "actief",
   "topics": [
@@ -506,6 +553,11 @@
     "2026-12-09",
     8,
     463
+   ],
+   [
+    "2026-12-10",
+    12,
+    1094
    ]
   ]
  },
@@ -845,7 +897,7 @@
   "first_seen": "2026-12-09",
   "homepage": "https://mp.jobleap4u.com/",
   "language": "CSS",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 9547,
   "status": "actief",
   "topics": [
@@ -857,6 +909,11 @@
     "2026-12-09",
     12,
     217
+   ],
+   [
+    "2026-12-10",
+    7,
+    1193
    ]
   ]
  },
@@ -1662,7 +1719,7 @@
   "first_seen": "2026-12-08",
   "homepage": "https://www.elastic.co/products/elasticsearch",
   "language": "Java",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 79031,
   "status": "actief",
   "topics": [
@@ -1680,6 +1737,11 @@
     "2026-12-09",
     13,
     196
+   ],
+   [
+    "2026-12-10",
+    11,
+    233
    ]
   ]
  },
@@ -1980,6 +2042,22 @@
     "2026-12-08",
     6,
     5
+   ]
+  ]
+ },
+ "forcedotcom/sf-skills": {
+  "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+  "first_seen": "2026-12-10",
+  "language": "Python",
+  "last_seen": "2026-12-10",
+  "stars_first": 1306,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-10",
+    4,
+    4
    ]
   ]
  },
@@ -2320,7 +2398,7 @@
   "first_seen": "2026-12-09",
   "homepage": "https://hindsight.ai/oss",
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 68174,
   "status": "actief",
   "topics": [
@@ -2334,6 +2412,11 @@
     "2026-12-09",
     5,
     1563
+   ],
+   [
+    "2026-12-10",
+    6,
+    2236
    ]
   ]
  },
@@ -2600,12 +2683,38 @@
    ]
   ]
  },
+ "koala73/worldmonitor": {
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "first_seen": "2026-12-10",
+  "homepage": "https://www.worldmonitor.app",
+  "language": "TypeScript",
+  "last_seen": "2026-12-10",
+  "stars_first": 92170,
+  "status": "actief",
+  "topics": [
+   "ai",
+   "dashboard",
+   "geopolitics",
+   "monitoring",
+   "news",
+   "osint",
+   "opensource",
+   "palantir"
+  ],
+  "trending": [
+   [
+    "2026-12-10",
+    9,
+    357
+   ]
+  ]
+ },
  "langbot-app/LangBot": {
-  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "first_seen": "2026-12-09",
   "homepage": "https://space.langbot.app/cloud",
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 20464,
   "status": "actief",
   "topics": [
@@ -2623,6 +2732,11 @@
     "2026-12-09",
     9,
     387
+   ],
+   [
+    "2026-12-10",
+    1,
+    845
    ]
   ]
  },
@@ -2687,7 +2801,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://magnitude.dev",
   "language": "Rust",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 11273,
   "status": "actief",
   "topics": [],
@@ -2706,6 +2820,11 @@
     "2026-12-09",
     2,
     1585
+   ],
+   [
+    "2026-12-10",
+    2,
+    1750
    ]
   ]
  },
@@ -2976,7 +3095,7 @@
   "first_seen": "2026-12-09",
   "homepage": "https://contextmode.ai",
   "language": "JavaScript",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "stars_first": 35308,
   "status": "actief",
   "topics": [
@@ -2994,6 +3113,11 @@
     "2026-12-09",
     7,
     175
+   ],
+   [
+    "2026-12-10",
+    3,
+    438
    ]
   ]
  },
@@ -4271,6 +4395,32 @@
     "2026-11-15",
     12,
     520
+   ]
+  ]
+ },
+ "zed-industries/gpui": {
+  "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+  "first_seen": "2026-12-10",
+  "homepage": "https://gpui.rs/",
+  "language": "Rust",
+  "last_seen": "2026-12-10",
+  "stars_first": 4391,
+  "status": "actief",
+  "topics": [
+   "cross-platform",
+   "desktop",
+   "gpu",
+   "gpu-acceleration",
+   "gpui",
+   "gui",
+   "rust",
+   "web"
+  ],
+  "trending": [
+   [
+    "2026-12-10",
+    8,
+    918
    ]
   ]
  },
