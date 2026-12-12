@@ -51,6 +51,31 @@
    ]
   ]
  },
+ "BaaRai/ARTEX": {
+  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "first_seen": "2026-12-12",
+  "language": "Go",
+  "last_seen": "2026-12-12",
+  "stars_first": 38936,
+  "status": "actief",
+  "topics": [
+   "rea",
+   "ai",
+   "ai-agents",
+   "autonomous-agents",
+   "bug-bounty",
+   "docker",
+   "golang",
+   "linux"
+  ],
+  "trending": [
+   [
+    "2026-12-12",
+    4,
+    1068
+   ]
+  ]
+ },
  "BitterSecurity/Decepticon": {
   "description": "Autonomous Hacking Agent for Red Team",
   "first_seen": "2026-12-07",
@@ -154,11 +179,11 @@
   ]
  },
  "CopilotKit/OpenBot": {
-  "description": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+  "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "first_seen": "2026-11-12",
   "homepage": "https://open.bot",
   "language": "TypeScript",
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-12",
   "stars_first": 11231,
   "status": "actief",
   "topics": [
@@ -175,6 +200,11 @@
     "2026-11-12",
     11,
     291
+   ],
+   [
+    "2026-12-12",
+    8,
+    223
    ]
   ]
  },
@@ -214,7 +244,7 @@
   "first_seen": "2026-12-11",
   "homepage": "https://ponytail.dev",
   "language": "JavaScript",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 209235,
   "status": "actief",
   "topics": [
@@ -232,6 +262,11 @@
     "2026-12-11",
     10,
     645
+   ],
+   [
+    "2026-12-12",
+    10,
+    1110
    ]
   ]
  },
@@ -591,7 +626,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://hermesagent.com",
   "language": "Python",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "stars_first": 270116,
   "status": "actief",
   "topics": [
@@ -609,6 +644,11 @@
     "2026-12-10",
     5,
     376
+   ],
+   [
+    "2026-12-12",
+    9,
+    336
    ]
   ]
  },
@@ -616,7 +656,7 @@
   "description": "",
   "first_seen": "2026-12-11",
   "language": "Lua",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 2081,
   "status": "actief",
   "topics": [],
@@ -625,6 +665,11 @@
     "2026-12-11",
     12,
     47
+   ],
+   [
+    "2026-12-12",
+    5,
+    108
    ]
   ]
  },
@@ -1609,7 +1654,7 @@
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "first_seen": "2026-11-07",
   "language": "JavaScript",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 65443,
   "status": "actief",
   "topics": [],
@@ -1628,6 +1673,11 @@
     "2026-12-11",
     2,
     453
+   ],
+   [
+    "2026-12-12",
+    6,
+    1418
    ]
   ]
  },
@@ -2608,7 +2658,7 @@
  "jesdga95/basalt": {
   "description": "Local inference engine optimized for NVIDIA Blackwell",
   "first_seen": "2026-12-07",
-  "homepage": "https://basalt.jgulfo.com",
+  "homepage": "https://basaltllm.com",
   "language": "C++",
   "last_seen": "2026-12-08",
   "stars_first": 3851,
@@ -2806,7 +2856,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://www.worldmonitor.app",
   "language": "TypeScript",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 92170,
   "status": "actief",
   "topics": [
@@ -2829,15 +2879,20 @@
     "2026-12-11",
     4,
     673
+   ],
+   [
+    "2026-12-12",
+    7,
+    608
    ]
   ]
  },
  "langbot-app/LangBot": {
-  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "first_seen": "2026-12-09",
   "homepage": "https://space.langbot.app/cloud",
   "language": "Python",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 20464,
   "status": "actief",
   "topics": [
@@ -2865,6 +2920,11 @@
     "2026-12-11",
     3,
     1555
+   ],
+   [
+    "2026-12-12",
+    3,
+    926
    ]
   ]
  },
@@ -3223,7 +3283,7 @@
   "first_seen": "2026-12-09",
   "homepage": "https://contextmode.ai",
   "language": "JavaScript",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 35308,
   "status": "actief",
   "topics": [
@@ -3251,6 +3311,11 @@
     "2026-12-11",
     1,
     469
+   ],
+   [
+    "2026-12-12",
+    1,
+    1273
    ]
   ]
  },
@@ -3264,12 +3329,12 @@
   "topics": [
    "reddit",
    "twitter",
-   "polymarket",
    "youtube",
    "instagram",
    "tiktok",
    "agent-skills",
-   "artificial-intelligence"
+   "artificial-intelligence",
+   "bot"
   ],
   "trending": [
    [
@@ -4406,6 +4471,22 @@
    ]
   ]
  },
+ "twobirdsfly/Hentai-Park": {
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "first_seen": "2026-12-12",
+  "language": "TypeScript",
+  "last_seen": "2026-12-12",
+  "stars_first": 9657,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-12",
+    12,
+    1638
+   ]
+  ]
+ },
  "unslothai/unsloth": {
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "first_seen": "2026-12-05",
@@ -4536,7 +4617,7 @@
   "first_seen": "2026-12-11",
   "homepage": "https://weaveos.com/products/router",
   "language": "Go",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 5975,
   "status": "actief",
   "topics": [
@@ -4553,6 +4634,11 @@
     "2026-12-11",
     11,
     93
+   ],
+   [
+    "2026-12-12",
+    11,
+    293
    ]
   ]
  },
@@ -4585,7 +4671,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://gpui.rs/",
   "language": "Rust",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "stars_first": 4391,
   "status": "actief",
   "topics": [
@@ -4608,6 +4694,11 @@
     "2026-12-11",
     14,
     1078
+   ],
+   [
+    "2026-12-12",
+    2,
+    648
    ]
   ]
  },

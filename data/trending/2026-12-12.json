@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-12",
+ "fetched_at": "2026-12-12T20:29+01:00",
+ "items": [
+  {
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "forks": 2754,
+   "language": "JavaScript",
+   "rank": 1,
+   "repo": "mksglu/context-mode",
+   "stars": 37734,
+   "stars_today": 1273
+  },
+  {
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "forks": 566,
+   "language": "Rust",
+   "rank": 2,
+   "repo": "zed-industries/gpui",
+   "stars": 5884,
+   "stars_today": 648
+  },
+  {
+   "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "forks": 2519,
+   "language": "Python",
+   "rank": 3,
+   "repo": "langbot-app/LangBot",
+   "stars": 23796,
+   "stars_today": 926
+  },
+  {
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "forks": 14263,
+   "language": "Go",
+   "rank": 4,
+   "repo": "BaaRai/ARTEX",
+   "stars": 38936,
+   "stars_today": 1068
+  },
+  {
+   "description": "",
+   "forks": 898,
+   "language": "Lua",
+   "rank": 5,
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "stars": 2174,
+   "stars_today": 108
+  },
+  {
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "forks": 6232,
+   "language": "JavaScript",
+   "rank": 6,
+   "repo": "cloudflare/security-audit-skill",
+   "stars": 86140,
+   "stars_today": 1418
+  },
+  {
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "forks": 14879,
+   "language": "TypeScript",
+   "rank": 7,
+   "repo": "koala73/worldmonitor",
+   "stars": 93411,
+   "stars_today": 608
+  },
+  {
+   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "forks": 2217,
+   "language": "TypeScript",
+   "rank": 8,
+   "repo": "CopilotKit/OpenBot",
+   "stars": 15455,
+   "stars_today": 223
+  },
+  {
+   "description": "The agent that grows with you",
+   "forks": 62160,
+   "language": "Python",
+   "rank": 9,
+   "repo": "NousResearch/hermes-agent",
+   "stars": 271031,
+   "stars_today": 336
+  },
+  {
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "forks": 12583,
+   "language": "JavaScript",
+   "rank": 10,
+   "repo": "DietrichGebert/ponytail",
+   "stars": 210353,
+   "stars_today": 1110
+  },
+  {
+   "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+   "forks": 504,
+   "language": "Go",
+   "rank": 11,
+   "repo": "weave-os/router",
+   "stars": 6233,
+   "stars_today": 293
+  },
+  {
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "forks": 1223,
+   "language": "TypeScript",
+   "rank": 12,
+   "repo": "twobirdsfly/Hentai-Park",
+   "stars": 9657,
+   "stars_today": 1638
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
