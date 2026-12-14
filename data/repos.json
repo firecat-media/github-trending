@@ -3,7 +3,7 @@
   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "first_seen": "2026-12-13",
   "language": "Rust",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "stars_first": 40104,
   "status": "actief",
   "topics": [
@@ -19,6 +19,11 @@
     "2026-12-13",
     7,
     193
+   ],
+   [
+    "2026-12-14",
+    8,
+    553
    ]
   ]
  },
@@ -26,7 +31,7 @@
   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
   "first_seen": "2026-11-12",
   "language": "Python",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-14",
   "stars_first": 68880,
   "status": "actief",
   "topics": [],
@@ -40,6 +45,11 @@
     "2026-12-05",
     10,
     388
+   ],
+   [
+    "2026-12-14",
+    6,
+    500
    ]
   ]
  },
@@ -298,6 +308,31 @@
    ]
   ]
  },
+ "Genymobile/scrcpy": {
+  "description": "Display and control your Android device",
+  "first_seen": "2026-12-14",
+  "language": "C",
+  "last_seen": "2026-12-14",
+  "stars_first": 157709,
+  "status": "actief",
+  "topics": [
+   "android",
+   "c",
+   "libav",
+   "ffmpeg",
+   "screen",
+   "mirroring",
+   "recording",
+   "camera"
+  ],
+  "trending": [
+   [
+    "2026-12-14",
+    13,
+    310
+   ]
+  ]
+ },
  "GoogleChrome/modern-web-guidance-src": {
   "description": "Keep your coding agent up to date with the latest web best practices",
   "first_seen": "2026-11-11",
@@ -519,7 +554,7 @@
   "first_seen": "2026-12-13",
   "homepage": "https://keygraph.io/",
   "language": "TypeScript",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "stars_first": 53280,
   "status": "actief",
   "topics": [
@@ -537,6 +572,11 @@
     "2026-12-13",
     6,
     78
+   ],
+   [
+    "2026-12-14",
+    9,
+    672
    ]
   ]
  },
@@ -685,7 +725,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://hermesagent.com",
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "stars_first": 270116,
   "status": "actief",
   "topics": [
@@ -713,6 +753,11 @@
     "2026-12-13",
     8,
     579
+   ],
+   [
+    "2026-12-14",
+    10,
+    676
    ]
   ]
  },
@@ -1174,7 +1219,7 @@
   "first_seen": "2026-12-13",
   "homepage": "https://libredesk.io",
   "language": "Go",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "stars_first": 4040,
   "status": "actief",
   "topics": [
@@ -1192,6 +1237,11 @@
     "2026-12-13",
     12,
     247
+   ],
+   [
+    "2026-12-14",
+    3,
+    773
    ]
   ]
  },
@@ -2673,6 +2723,32 @@
    ]
   ]
  },
+ "heygen-com/hyperframes": {
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "first_seen": "2026-12-14",
+  "homepage": "https://hyperframes.studio",
+  "language": "TypeScript",
+  "last_seen": "2026-12-14",
+  "stars_first": 103852,
+  "status": "actief",
+  "topics": [
+   "ai",
+   "animation",
+   "ffmpeg",
+   "gsap",
+   "html",
+   "mcp",
+   "puppeteer",
+   "rendering"
+  ],
+  "trending": [
+   [
+    "2026-12-14",
+    1,
+    1923
+   ]
+  ]
+ },
  "hindsightai/hindsight": {
   "description": "Hindsight: Agent Memory That Learns",
   "first_seen": "2026-12-09",
@@ -2738,6 +2814,32 @@
     "2026-11-11",
     8,
     640
+   ]
+  ]
+ },
+ "horizon-rust/horizon": {
+  "description": "Minecraft 26.3 rewritten in Rust.",
+  "first_seen": "2026-12-14",
+  "homepage": "https://playhorizon.dev",
+  "language": "Rust",
+  "last_seen": "2026-12-14",
+  "stars_first": 12749,
+  "status": "actief",
+  "topics": [
+   "game-engine",
+   "linux",
+   "minecraft",
+   "reimplementation",
+   "rust",
+   "vulkan",
+   "wgpu",
+   "gamedev"
+  ],
+  "trending": [
+   [
+    "2026-12-14",
+    4,
+    131
    ]
   ]
  },
@@ -3405,7 +3507,7 @@
   "first_seen": "2026-12-09",
   "homepage": "https://contextmode.ai",
   "language": "JavaScript",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "stars_first": 35308,
   "status": "actief",
   "topics": [
@@ -3443,6 +3545,11 @@
     "2026-12-13",
     1,
     1067
+   ],
+   [
+    "2026-12-14",
+    2,
+    1524
    ]
   ]
  },
@@ -3885,6 +3992,44 @@
    ]
   ]
  },
+ "openai/openai-cookbook": {
+  "description": "Examples and guides for using the OpenAI API",
+  "first_seen": "2026-12-14",
+  "homepage": "https://cookbook.openai.com",
+  "language": "Jupyter Notebook",
+  "last_seen": "2026-12-14",
+  "stars_first": 78069,
+  "status": "actief",
+  "topics": [
+   "openai",
+   "chatgpt",
+   "gpt-4",
+   "openai-api"
+  ],
+  "trending": [
+   [
+    "2026-12-14",
+    12,
+    70
+   ]
+  ]
+ },
+ "openai/skills": {
+  "description": "Skills Catalog for Codex",
+  "first_seen": "2026-12-14",
+  "language": "Python",
+  "last_seen": "2026-12-14",
+  "stars_first": 29800,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-14",
+    5,
+    185
+   ]
+  ]
+ },
  "openvinotoolkit/openvino": {
   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
   "first_seen": "2026-11-18",
@@ -4080,6 +4225,30 @@
     "2026-11-18",
     20,
     52
+   ]
+  ]
+ },
+ "qbittorrent/qBittorrent": {
+  "description": "qBittorrent BitTorrent client",
+  "first_seen": "2026-12-14",
+  "homepage": "https://www.qbittorrent.org",
+  "language": "C++",
+  "last_seen": "2026-12-14",
+  "stars_first": 42563,
+  "status": "actief",
+  "topics": [
+   "c-plus-plus",
+   "bittorrent",
+   "torrent",
+   "crossplatform",
+   "bittorrent-client",
+   "torrent-client"
+  ],
+  "trending": [
+   [
+    "2026-12-14",
+    11,
+    110
    ]
   ]
  },
@@ -4618,7 +4787,7 @@
   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
   "first_seen": "2026-12-12",
   "language": "TypeScript",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "stars_first": 9657,
   "status": "actief",
   "topics": [],
@@ -4632,6 +4801,11 @@
     "2026-12-13",
     4,
     1651
+   ],
+   [
+    "2026-12-14",
+    7,
+    3388
    ]
   ]
  },
