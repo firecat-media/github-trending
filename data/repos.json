@@ -145,8 +145,8 @@
    ],
    [
     "2026-12-16",
-    1,
-    1685
+    6,
+    2615
    ]
   ]
  },
@@ -1184,6 +1184,32 @@
    ]
   ]
  },
+ "Zaneris/passenger": {
+  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "first_seen": "2026-12-16",
+  "homepage": "https://passenger-ide.net",
+  "language": "C#",
+  "last_seen": "2026-12-16",
+  "stars_first": 1737,
+  "status": "actief",
+  "topics": [
+   "avalonia",
+   "csharp",
+   "debugger",
+   "dotnet",
+   "ide",
+   "mcp",
+   "profiler",
+   "roslyn"
+  ],
+  "trending": [
+   [
+    "2026-12-16",
+    7,
+    521
+   ]
+  ]
+ },
  "ZhuLinsen/daily_stock_analysis": {
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
   "first_seen": "2026-11-09",
@@ -1518,6 +1544,32 @@
     "2026-11-18",
     13,
     239
+   ]
+  ]
+ },
+ "aquasecurity/trivy": {
+  "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+  "first_seen": "2026-12-16",
+  "homepage": "https://trivy.dev",
+  "language": "Go",
+  "last_seen": "2026-12-16",
+  "stars_first": 40350,
+  "status": "actief",
+  "topics": [
+   "security",
+   "security-tools",
+   "docker",
+   "containers",
+   "vulnerability-scanners",
+   "vulnerability-detection",
+   "vulnerability",
+   "golang"
+  ],
+  "trending": [
+   [
+    "2026-12-16",
+    11,
+    77
    ]
   ]
  },
@@ -1976,8 +2028,8 @@
   "trending": [
    [
     "2026-12-16",
-    10,
-    621
+    2,
+    830
    ]
   ]
  },
@@ -2499,6 +2551,32 @@
    ]
   ]
  },
+ "gofiber/fiber": {
+  "description": "⚡️ Express inspired web framework written in Go",
+  "first_seen": "2026-12-16",
+  "homepage": "https://gofiber.io",
+  "language": "Go",
+  "last_seen": "2026-12-16",
+  "stars_first": 40548,
+  "status": "actief",
+  "topics": [
+   "go",
+   "golang",
+   "fiber",
+   "web",
+   "fast",
+   "flexible",
+   "friendly",
+   "rest-api"
+  ],
+  "trending": [
+   [
+    "2026-12-16",
+    12,
+    27
+   ]
+  ]
+ },
  "goharbor/harbor": {
   "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
   "first_seen": "2026-12-08",
@@ -2781,8 +2859,8 @@
    ],
    [
     "2026-12-16",
-    2,
-    3193
+    3,
+    2126
    ]
   ]
  },
@@ -2880,8 +2958,8 @@
    ],
    [
     "2026-12-16",
-    4,
-    1216
+    8,
+    1040
    ]
   ]
  },
@@ -2913,6 +2991,22 @@
     "2026-12-08",
     20,
     576
+   ]
+  ]
+ },
+ "jamwithai/production-agentic-rag-course": {
+  "description": "",
+  "first_seen": "2026-12-16",
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "stars_first": 10749,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-16",
+    9,
+    170
    ]
   ]
  },
@@ -3340,8 +3434,8 @@
    ],
    [
     "2026-12-16",
-    9,
-    953
+    5,
+    1313
    ]
   ]
  },
@@ -4082,8 +4176,8 @@
   "trending": [
    [
     "2026-12-16",
-    11,
-    106
+    1,
+    621
    ]
   ]
  },
@@ -4476,6 +4570,32 @@
     "2026-11-11",
     4,
     333
+   ]
+  ]
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "first_seen": "2026-12-16",
+  "homepage": "https://linkedin.com/in/shanraisshan",
+  "language": "HTML",
+  "last_seen": "2026-12-16",
+  "stars_first": 70873,
+  "status": "actief",
+  "topics": [
+   "claude-ai",
+   "claude-code",
+   "best-practices",
+   "claude",
+   "claude-code-best-practices",
+   "agentic-engineering",
+   "anthropic",
+   "claude-code-agents"
+  ],
+  "trending": [
+   [
+    "2026-12-16",
+    4,
+    160
    ]
   ]
  },
@@ -4972,6 +5092,32 @@
     "2026-11-11",
     6,
     712
+   ]
+  ]
+ },
+ "vllm-project/vllm-ascend": {
+  "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+  "first_seen": "2026-12-16",
+  "homepage": "https://docs.vllm.ai/projects/ascend",
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "stars_first": 3319,
+  "status": "actief",
+  "topics": [
+   "inference",
+   "llm",
+   "llm-serving",
+   "llmops",
+   "mlops",
+   "model-serving",
+   "transformer",
+   "vllm"
+  ],
+  "trending": [
+   [
+    "2026-12-16",
+    10,
+    6
    ]
   ]
  },

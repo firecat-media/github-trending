@@ -1,105 +1,114 @@
 {
  "date": "2026-12-16",
- "fetched_at": "2026-12-16T01:14+01:00",
+ "fetched_at": "2026-12-16T16:17+01:00",
  "items": [
   {
-   "description": "Autonomous Hacking Agent for Red Team",
-   "forks": 2861,
-   "language": "Python",
-   "rank": 1,
-   "repo": "BitterSecurity/Decepticon",
-   "stars": 15990,
-   "stars_today": 1685
-  },
-  {
-   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "forks": 10085,
-   "language": "TypeScript",
-   "rank": 2,
-   "repo": "heygen-com/hyperframes",
-   "stars": 106690,
-   "stars_today": 3193
-  },
-  {
-   "description": "The agent that grows with you",
-   "forks": 62561,
-   "language": "Python",
-   "rank": 3,
-   "repo": "NousResearch/hermes-agent",
-   "stars": 273011,
-   "stars_today": 672
-  },
-  {
-   "description": "Minecraft 26.3 rewritten in Rust.",
-   "forks": 2553,
-   "language": "Rust",
-   "rank": 4,
-   "repo": "horizon-rust/horizon",
-   "stars": 13965,
-   "stars_today": 1216
-  },
-  {
-   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-   "forks": 2013,
-   "language": "TypeScript",
-   "rank": 5,
-   "repo": "twobirdsfly/Hentai-Park",
-   "stars": 17278,
-   "stars_today": 2654
-  },
-  {
-   "description": "An agentic skills framework & software development methodology that works.",
-   "forks": 30206,
-   "language": "Shell",
-   "rank": 6,
-   "repo": "obra/superpowers",
-   "stars": 338500,
-   "stars_today": 588
-  },
-  {
-   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-   "forks": 2725,
+   "description": "OpenAI Plugins",
+   "forks": 1237,
    "language": "JavaScript",
-   "rank": 7,
-   "repo": "mksglu/context-mode",
-   "stars": 41165,
-   "stars_today": 968
-  },
-  {
-   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-   "forks": 8277,
-   "language": "Python",
-   "rank": 8,
-   "repo": "shiyu-coder/Kronos",
-   "stars": 49448,
-   "stars_today": 76
-  },
-  {
-   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "forks": 29581,
-   "language": "Shell",
-   "rank": 9,
-   "repo": "mattpocock/skills",
-   "stars": 348260,
-   "stars_today": 953
-  },
-  {
-   "description": "A fast, native Microsoft Teams chat client.",
-   "forks": 217,
-   "language": "Rust",
-   "rank": 10,
-   "repo": "danieldaeschle/rusty-teams",
-   "stars": 1850,
+   "rank": 1,
+   "repo": "openai/plugins",
+   "stars": 9662,
    "stars_today": 621
   },
   {
-   "description": "OpenAI Plugins",
-   "forks": 1193,
-   "language": "JavaScript",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "forks": 274,
+   "language": "Rust",
+   "rank": 2,
+   "repo": "danieldaeschle/rusty-teams",
+   "stars": 2365,
+   "stars_today": 830
+  },
+  {
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "forks": 10178,
+   "language": "TypeScript",
+   "rank": 3,
+   "repo": "heygen-com/hyperframes",
+   "stars": 108052,
+   "stars_today": 2126
+  },
+  {
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "forks": 7001,
+   "language": "HTML",
+   "rank": 4,
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 70873,
+   "stars_today": 160
+  },
+  {
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "forks": 29666,
+   "language": "Shell",
+   "rank": 5,
+   "repo": "mattpocock/skills",
+   "stars": 349206,
+   "stars_today": 1313
+  },
+  {
+   "description": "Autonomous Hacking Agent for Red Team",
+   "forks": 3074,
+   "language": "Python",
+   "rank": 6,
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 17380,
+   "stars_today": 2615
+  },
+  {
+   "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "forks": 127,
+   "language": "C#",
+   "rank": 7,
+   "repo": "Zaneris/passenger",
+   "stars": 1737,
+   "stars_today": 521
+  },
+  {
+   "description": "Minecraft 26.3 rewritten in Rust.",
+   "forks": 2588,
+   "language": "Rust",
+   "rank": 8,
+   "repo": "horizon-rust/horizon",
+   "stars": 14594,
+   "stars_today": 1040
+  },
+  {
+   "description": "",
+   "forks": 2340,
+   "language": "Python",
+   "rank": 9,
+   "repo": "jamwithai/production-agentic-rag-course",
+   "stars": 10749,
+   "stars_today": 170
+  },
+  {
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "forks": 3052,
+   "language": "Python",
+   "rank": 10,
+   "repo": "vllm-project/vllm-ascend",
+   "stars": 3318,
+   "stars_today": 6
+  },
+  {
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "forks": 1052,
+   "language": "Go",
    "rank": 11,
-   "repo": "openai/plugins",
-   "stars": 9186,
-   "stars_today": 106
+   "repo": "aquasecurity/trivy",
+   "stars": 40349,
+   "stars_today": 77
+  },
+  {
+   "description": "⚡️ Express inspired web framework written in Go",
+   "forks": 2292,
+   "language": "Go",
+   "rank": 12,
+   "repo": "gofiber/fiber",
+   "stars": 40548,
+   "stars_today": 27
   }
  ],
  "source": "https://github.com/trending?since=daily"
