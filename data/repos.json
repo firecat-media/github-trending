@@ -56,7 +56,7 @@
  "ArnasDon/wacrm": {
   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
   "first_seen": "2026-12-05",
-  "homepage": "https://wacrm.tech",
+  "homepage": "https://fabulacrm.tech",
   "language": "TypeScript",
   "last_seen": "2026-12-06",
   "stars_first": 3085,
@@ -114,7 +114,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -142,6 +142,11 @@
     "2026-12-09",
     3,
     602
+   ],
+   [
+    "2026-12-16",
+    1,
+    1685
    ]
   ]
  },
@@ -725,7 +730,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://hermesagent.com",
   "language": "Python",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "stars_first": 270116,
   "status": "actief",
   "topics": [
@@ -758,6 +763,11 @@
     "2026-12-14",
     10,
     676
+   ],
+   [
+    "2026-12-16",
+    3,
+    672
    ]
   ]
  },
@@ -1949,6 +1959,28 @@
    ]
   ]
  },
+ "danieldaeschle/rusty-teams": {
+  "description": "A fast, native Microsoft Teams chat client.",
+  "first_seen": "2026-12-16",
+  "homepage": "https://danieldaeschle.github.io/rusty-teams/",
+  "language": "Rust",
+  "last_seen": "2026-12-16",
+  "stars_first": 1851,
+  "status": "actief",
+  "topics": [
+   "artcraft",
+   "gpui",
+   "ms-teams",
+   "rust"
+  ],
+  "trending": [
+   [
+    "2026-12-16",
+    10,
+    621
+   ]
+  ]
+ },
  "debpalash/VoiceStudio": {
   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "first_seen": "2026-12-06",
@@ -2728,7 +2760,7 @@
   "first_seen": "2026-12-14",
   "homepage": "https://hyperframes.studio",
   "language": "TypeScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "stars_first": 103852,
   "status": "actief",
   "topics": [
@@ -2746,6 +2778,11 @@
     "2026-12-14",
     1,
     1923
+   ],
+   [
+    "2026-12-16",
+    2,
+    3193
    ]
   ]
  },
@@ -2822,7 +2859,7 @@
   "first_seen": "2026-12-14",
   "homepage": "https://playhorizon.dev",
   "language": "Rust",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "stars_first": 12749,
   "status": "actief",
   "topics": [
@@ -2840,6 +2877,11 @@
     "2026-12-14",
     4,
     131
+   ],
+   [
+    "2026-12-16",
+    4,
+    1216
    ]
   ]
  },
@@ -3271,7 +3313,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-16",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -3295,6 +3337,11 @@
     "2026-12-05",
     4,
     1117
+   ],
+   [
+    "2026-12-16",
+    9,
+    953
    ]
   ]
  },
@@ -3507,7 +3554,7 @@
   "first_seen": "2026-12-09",
   "homepage": "https://contextmode.ai",
   "language": "JavaScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "stars_first": 35308,
   "status": "actief",
   "topics": [
@@ -3550,6 +3597,11 @@
     "2026-12-14",
     2,
     1524
+   ],
+   [
+    "2026-12-16",
+    7,
+    968
    ]
   ]
  },
@@ -3850,7 +3902,7 @@
   "description": "An agentic skills framework & software development methodology that works.",
   "first_seen": "2026-11-17",
   "language": "Shell",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-16",
   "stars_first": 318985,
   "status": "actief",
   "topics": [
@@ -3948,6 +4000,11 @@
     "2026-12-04",
     2,
     904
+   ],
+   [
+    "2026-12-16",
+    6,
+    588
    ]
   ]
  },
@@ -4011,6 +4068,22 @@
     "2026-12-14",
     12,
     70
+   ]
+  ]
+ },
+ "openai/plugins": {
+  "description": "OpenAI Plugins",
+  "first_seen": "2026-12-16",
+  "language": "JavaScript",
+  "last_seen": "2026-12-16",
+  "stars_first": 9187,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-16",
+    11,
+    106
    ]
   ]
  },
@@ -4451,7 +4524,7 @@
   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
   "first_seen": "2026-12-13",
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-16",
   "stars_first": 48999,
   "status": "actief",
   "topics": [],
@@ -4460,6 +4533,11 @@
     "2026-12-13",
     9,
     65
+   ],
+   [
+    "2026-12-16",
+    8,
+    76
    ]
   ]
  },
@@ -4787,7 +4865,7 @@
   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
   "first_seen": "2026-12-12",
   "language": "TypeScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "stars_first": 9657,
   "status": "actief",
   "topics": [],
@@ -4806,6 +4884,11 @@
     "2026-12-14",
     7,
     3388
+   ],
+   [
+    "2026-12-16",
+    5,
+    2654
    ]
   ]
  },
