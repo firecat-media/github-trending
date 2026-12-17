@@ -114,7 +114,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -147,6 +147,11 @@
     "2026-12-16",
     6,
     2615
+   ],
+   [
+    "2026-12-17",
+    6,
+    2614
    ]
   ]
  },
@@ -1189,7 +1194,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://passenger-ide.net",
   "language": "C#",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 1737,
   "status": "actief",
   "topics": [
@@ -1207,6 +1212,11 @@
     "2026-12-16",
     7,
     521
+   ],
+   [
+    "2026-12-17",
+    7,
+    523
    ]
   ]
  },
@@ -1552,7 +1562,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://trivy.dev",
   "language": "Go",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 40350,
   "status": "actief",
   "topics": [
@@ -1570,6 +1580,11 @@
     "2026-12-16",
     11,
     77
+   ],
+   [
+    "2026-12-17",
+    11,
+    48
    ]
   ]
  },
@@ -2014,9 +2029,9 @@
  "danieldaeschle/rusty-teams": {
   "description": "A fast, native Microsoft Teams chat client.",
   "first_seen": "2026-12-16",
-  "homepage": "https://danieldaeschle.github.io/rusty-teams/",
+  "homepage": "http://rusty-teams.app/",
   "language": "Rust",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 1851,
   "status": "actief",
   "topics": [
@@ -2030,6 +2045,11 @@
     "2026-12-16",
     2,
     830
+   ],
+   [
+    "2026-12-17",
+    2,
+    825
    ]
   ]
  },
@@ -2556,7 +2576,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://gofiber.io",
   "language": "Go",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 40548,
   "status": "actief",
   "topics": [
@@ -2574,6 +2594,11 @@
     "2026-12-16",
     12,
     27
+   ],
+   [
+    "2026-12-17",
+    12,
+    33
    ]
   ]
  },
@@ -2838,7 +2863,7 @@
   "first_seen": "2026-12-14",
   "homepage": "https://hyperframes.studio",
   "language": "TypeScript",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 103852,
   "status": "actief",
   "topics": [
@@ -2861,6 +2886,11 @@
     "2026-12-16",
     3,
     2126
+   ],
+   [
+    "2026-12-17",
+    3,
+    2118
    ]
   ]
  },
@@ -2937,7 +2967,7 @@
   "first_seen": "2026-12-14",
   "homepage": "https://playhorizon.dev",
   "language": "Rust",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 12749,
   "status": "actief",
   "topics": [
@@ -2958,6 +2988,11 @@
    ],
    [
     "2026-12-16",
+    8,
+    1040
+   ],
+   [
+    "2026-12-17",
     8,
     1040
    ]
@@ -2998,7 +3033,7 @@
   "description": "",
   "first_seen": "2026-12-16",
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 10749,
   "status": "actief",
   "topics": [],
@@ -3007,6 +3042,11 @@
     "2026-12-16",
     9,
     170
+   ],
+   [
+    "2026-12-17",
+    9,
+    173
    ]
   ]
  },
@@ -3407,7 +3447,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -3434,6 +3474,11 @@
    ],
    [
     "2026-12-16",
+    5,
+    1313
+   ],
+   [
+    "2026-12-17",
     5,
     1313
    ]
@@ -4169,7 +4214,7 @@
   "description": "OpenAI Plugins",
   "first_seen": "2026-12-16",
   "language": "JavaScript",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 9187,
   "status": "actief",
   "topics": [],
@@ -4178,6 +4223,11 @@
     "2026-12-16",
     1,
     621
+   ],
+   [
+    "2026-12-17",
+    1,
+    620
    ]
   ]
  },
@@ -4578,7 +4628,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://linkedin.com/in/shanraisshan",
   "language": "HTML",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 70873,
   "status": "actief",
   "topics": [
@@ -4596,6 +4646,11 @@
     "2026-12-16",
     4,
     160
+   ],
+   [
+    "2026-12-17",
+    4,
+    753
    ]
   ]
  },
@@ -5100,7 +5155,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://docs.vllm.ai/projects/ascend",
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "stars_first": 3319,
   "status": "actief",
   "topics": [
@@ -5116,6 +5171,11 @@
   "trending": [
    [
     "2026-12-16",
+    10,
+    6
+   ],
+   [
+    "2026-12-17",
     10,
     6
    ]
