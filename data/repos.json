@@ -114,7 +114,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -152,6 +152,11 @@
     "2026-12-17",
     6,
     2614
+   ],
+   [
+    "2026-12-18",
+    10,
+    1419
    ]
   ]
  },
@@ -1190,11 +1195,11 @@
   ]
  },
  "Zaneris/passenger": {
-  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
   "first_seen": "2026-12-16",
   "homepage": "https://passenger-ide.net",
   "language": "C#",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 1737,
   "status": "actief",
   "topics": [
@@ -1217,6 +1222,11 @@
     "2026-12-17",
     7,
     523
+   ],
+   [
+    "2026-12-18",
+    9,
+    386
    ]
   ]
  },
@@ -1562,7 +1572,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://trivy.dev",
   "language": "Go",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 40350,
   "status": "actief",
   "topics": [
@@ -1585,6 +1595,11 @@
     "2026-12-17",
     11,
     48
+   ],
+   [
+    "2026-12-18",
+    8,
+    369
    ]
   ]
  },
@@ -1925,6 +1940,27 @@
    ]
   ]
  },
+ "commaai/openpilot": {
+  "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "first_seen": "2026-12-18",
+  "homepage": "https://comma.ai/openpilot",
+  "language": "Python",
+  "last_seen": "2026-12-18",
+  "stars_first": 65599,
+  "status": "actief",
+  "topics": [
+   "driver-assistance-systems",
+   "robotics",
+   "advanced-driver-assistance-systems"
+  ],
+  "trending": [
+   [
+    "2026-12-18",
+    7,
+    218
+   ]
+  ]
+ },
  "cursor/plugins": {
   "description": "Cursor plugin specification and official plugins",
   "first_seen": "2026-11-17",
@@ -2031,7 +2067,7 @@
   "first_seen": "2026-12-16",
   "homepage": "http://rusty-teams.app/",
   "language": "Rust",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 1851,
   "status": "actief",
   "topics": [
@@ -2050,6 +2086,11 @@
     "2026-12-17",
     2,
     825
+   ],
+   [
+    "2026-12-18",
+    5,
+    670
    ]
   ]
  },
@@ -2576,7 +2617,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://gofiber.io",
   "language": "Go",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 40548,
   "status": "actief",
   "topics": [
@@ -2599,6 +2640,11 @@
     "2026-12-17",
     12,
     33
+   ],
+   [
+    "2026-12-18",
+    6,
+    385
    ]
   ]
  },
@@ -2651,6 +2697,27 @@
     "2026-11-10",
     5,
     453
+   ]
+  ]
+ },
+ "google-gemini/gemini-skills": {
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "first_seen": "2026-12-18",
+  "homepage": "https://ai.google.dev/gemini-api/docs",
+  "language": "Python",
+  "last_seen": "2026-12-18",
+  "stars_first": 6290,
+  "status": "actief",
+  "topics": [
+   "gemini",
+   "gemini-api",
+   "skills"
+  ],
+  "trending": [
+   [
+    "2026-12-18",
+    4,
+    265
    ]
   ]
  },
@@ -3447,7 +3514,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -3481,6 +3548,11 @@
     "2026-12-17",
     5,
     1313
+   ],
+   [
+    "2026-12-18",
+    2,
+    1347
    ]
   ]
  },
@@ -3691,7 +3763,7 @@
  "mksglu/context-mode": {
   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
   "first_seen": "2026-12-09",
-  "homepage": "https://contextmode.ai",
+  "homepage": "https://contextmode.ai/engine",
   "language": "JavaScript",
   "last_seen": "2026-12-16",
   "stars_first": 35308,
@@ -4041,7 +4113,7 @@
   "description": "An agentic skills framework & software development methodology that works.",
   "first_seen": "2026-11-17",
   "language": "Shell",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-18",
   "stars_first": 318985,
   "status": "actief",
   "topics": [
@@ -4144,6 +4216,11 @@
     "2026-12-16",
     6,
     588
+   ],
+   [
+    "2026-12-18",
+    11,
+    571
    ]
   ]
  },
@@ -4214,7 +4291,7 @@
   "description": "OpenAI Plugins",
   "first_seen": "2026-12-16",
   "language": "JavaScript",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 9187,
   "status": "actief",
   "topics": [],
@@ -4228,6 +4305,11 @@
     "2026-12-17",
     1,
     620
+   ],
+   [
+    "2026-12-18",
+    1,
+    1248
    ]
   ]
  },
@@ -4628,7 +4710,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://linkedin.com/in/shanraisshan",
   "language": "HTML",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "stars_first": 70873,
   "status": "actief",
   "topics": [
@@ -4651,13 +4733,18 @@
     "2026-12-17",
     4,
     753
+   ],
+   [
+    "2026-12-18",
+    3,
+    1265
    ]
   ]
  },
  "sherlock-project/sherlock": {
   "description": "Hunt down social media accounts by username across social networks",
   "first_seen": "2026-11-07",
-  "homepage": "https://sherlockproject.xyz",
+  "homepage": "https://sherlockproject.org",
   "language": "Python",
   "last_seen": "2026-11-10",
   "stars_first": 100210,

@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-18",
+ "fetched_at": "2026-12-18T11:28+01:00",
+ "items": [
+  {
+   "description": "OpenAI Plugins",
+   "forks": 1385,
+   "language": "JavaScript",
+   "rank": 1,
+   "repo": "openai/plugins",
+   "stars": 11749,
+   "stars_today": 1248
+  },
+  {
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "forks": 29790,
+   "language": "Shell",
+   "rank": 2,
+   "repo": "mattpocock/skills",
+   "stars": 351379,
+   "stars_today": 1347
+  },
+  {
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "forks": 7121,
+   "language": "HTML",
+   "rank": 3,
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 73009,
+   "stars_today": 1265
+  },
+  {
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "forks": 660,
+   "language": "Python",
+   "rank": 4,
+   "repo": "google-gemini/gemini-skills",
+   "stars": 6289,
+   "stars_today": 265
+  },
+  {
+   "description": "A fast, native Microsoft Teams chat client.",
+   "forks": 335,
+   "language": "Rust",
+   "rank": 5,
+   "repo": "danieldaeschle/rusty-teams",
+   "stars": 3175,
+   "stars_today": 670
+  },
+  {
+   "description": "⚡️ Express inspired web framework written in Go",
+   "forks": 2254,
+   "language": "Go",
+   "rank": 6,
+   "repo": "gofiber/fiber",
+   "stars": 41074,
+   "stars_today": 385
+  },
+  {
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "forks": 11601,
+   "language": "Python",
+   "rank": 7,
+   "repo": "commaai/openpilot",
+   "stars": 65599,
+   "stars_today": 218
+  },
+  {
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "forks": 1085,
+   "language": "Go",
+   "rank": 8,
+   "repo": "aquasecurity/trivy",
+   "stars": 40960,
+   "stars_today": 369
+  },
+  {
+   "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+   "forks": 158,
+   "language": "C#",
+   "rank": 9,
+   "repo": "Zaneris/passenger",
+   "stars": 2265,
+   "stars_today": 386
+  },
+  {
+   "description": "Autonomous Hacking Agent for Red Team",
+   "forks": 3297,
+   "language": "Python",
+   "rank": 10,
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 19592,
+   "stars_today": 1419
+  },
+  {
+   "description": "An agentic skills framework & software development methodology that works.",
+   "forks": 30277,
+   "language": "Shell",
+   "rank": 11,
+   "repo": "obra/superpowers",
+   "stars": 340072,
+   "stars_today": 571
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
