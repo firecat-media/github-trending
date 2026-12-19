@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-19",
+ "fetched_at": "2026-12-19T10:58+01:00",
+ "items": [
+  {
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "forks": 29896,
+   "language": "Shell",
+   "rank": 1,
+   "repo": "mattpocock/skills",
+   "stars": 352459,
+   "stars_today": 1243
+  },
+  {
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "forks": 300,
+   "language": "TypeScript",
+   "rank": 2,
+   "repo": "Leonxlnx/cinetic",
+   "stars": 4497,
+   "stars_today": 677
+  },
+  {
+   "description": "OpenAI Plugins",
+   "forks": 1431,
+   "language": "JavaScript",
+   "rank": 3,
+   "repo": "openai/plugins",
+   "stars": 12163,
+   "stars_today": 1136
+  },
+  {
+   "description": "The PHP Interpreter",
+   "forks": 8567,
+   "language": "C",
+   "rank": 4,
+   "repo": "php/php-src",
+   "stars": 42012,
+   "stars_today": 24
+  },
+  {
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "forks": 687,
+   "language": "Python",
+   "rank": 5,
+   "repo": "google-gemini/gemini-skills",
+   "stars": 6741,
+   "stars_today": 718
+  },
+  {
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "forks": 11628,
+   "language": "Python",
+   "rank": 6,
+   "repo": "commaai/openpilot",
+   "stars": 65965,
+   "stars_today": 719
+  },
+  {
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "forks": 7165,
+   "language": "HTML",
+   "rank": 7,
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 73890,
+   "stars_today": 1184
+  },
+  {
+   "description": "An agentic skills framework & software development methodology that works.",
+   "forks": 30315,
+   "language": "Shell",
+   "rank": 8,
+   "repo": "obra/superpowers",
+   "stars": 340631,
+   "stars_today": 712
+  },
+  {
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "forks": 763,
+   "language": "Java",
+   "rank": 9,
+   "repo": "unitycatalog/unitycatalog",
+   "stars": 4156,
+   "stars_today": 68
+  },
+  {
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "forks": 892,
+   "language": "Rust",
+   "rank": 10,
+   "repo": "fastrepl/anarlog",
+   "stars": 10770,
+   "stars_today": 24
+  },
+  {
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "forks": 1097,
+   "language": "Go",
+   "rank": 11,
+   "repo": "aquasecurity/trivy",
+   "stars": 41192,
+   "stars_today": 323
+  },
+  {
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "forks": 3085,
+   "language": "Python",
+   "rank": 12,
+   "repo": "vllm-project/vllm-ascend",
+   "stars": 3537,
+   "stars_today": 22
+  },
+  {
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "forks": 896,
+   "language": "Python",
+   "rank": 13,
+   "repo": "NVIDIA/physicsnemo",
+   "stars": 3920,
+   "stars_today": 38
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}

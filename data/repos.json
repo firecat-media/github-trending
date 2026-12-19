@@ -595,6 +595,29 @@
    ]
   ]
  },
+ "Leonxlnx/cinetic": {
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "first_seen": "2026-12-19",
+  "language": "TypeScript",
+  "last_seen": "2026-12-19",
+  "stars_first": 4497,
+  "status": "actief",
+  "topics": [
+   "agent-skills",
+   "claude-code",
+   "claude-skills",
+   "launch-video",
+   "motion-design",
+   "remotion"
+  ],
+  "trending": [
+   [
+    "2026-12-19",
+    2,
+    677
+   ]
+  ]
+ },
  "Likely7/Veyra-NRVideo": {
   "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
   "first_seen": "2026-11-13",
@@ -706,6 +729,32 @@
     "2026-11-18",
     6,
     869
+   ]
+  ]
+ },
+ "NVIDIA/physicsnemo": {
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "first_seen": "2026-12-19",
+  "homepage": "https://developer.nvidia.com/physicsnemo",
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "stars_first": 3920,
+  "status": "actief",
+  "topics": [
+   "deep-learning",
+   "machine-learning",
+   "nvidia-gpu",
+   "physics",
+   "pytorch",
+   "nvidia-warp",
+   "cfd",
+   "pde"
+  ],
+  "trending": [
+   [
+    "2026-12-19",
+    13,
+    38
    ]
   ]
  },
@@ -1245,7 +1294,8 @@
    "quantitative-trading",
    "a-stock",
    "ai-agent",
-   "quantitative-finance"
+   "quantitative-finance",
+   "desktop-app"
   ],
   "trending": [
    [
@@ -1572,7 +1622,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://trivy.dev",
   "language": "Go",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 40350,
   "status": "actief",
   "topics": [
@@ -1600,6 +1650,11 @@
     "2026-12-18",
     8,
     369
+   ],
+   [
+    "2026-12-19",
+    11,
+    323
    ]
   ]
  },
@@ -1945,7 +2000,7 @@
   "first_seen": "2026-12-18",
   "homepage": "https://comma.ai/openpilot",
   "language": "Python",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 65599,
   "status": "actief",
   "topics": [
@@ -1958,6 +2013,11 @@
     "2026-12-18",
     7,
     218
+   ],
+   [
+    "2026-12-19",
+    6,
+    719
    ]
   ]
  },
@@ -2352,6 +2412,32 @@
    ]
   ]
  },
+ "fastrepl/anarlog": {
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "first_seen": "2026-12-19",
+  "homepage": "https://anarlog.so",
+  "language": "Rust",
+  "last_seen": "2026-12-19",
+  "stars_first": 10770,
+  "status": "actief",
+  "topics": [
+   "local-first",
+   "notetaking",
+   "open-source",
+   "rust",
+   "typescript",
+   "ai-notetaker",
+   "byok",
+   "gpui"
+  ],
+  "trending": [
+   [
+    "2026-12-19",
+    10,
+    24
+   ]
+  ]
+ },
  "figma/mcp-server-guide": {
   "description": "A guide on how to use the Figma MCP server",
   "first_seen": "2026-12-05",
@@ -2705,7 +2791,7 @@
   "first_seen": "2026-12-18",
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "language": "Python",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 6290,
   "status": "actief",
   "topics": [
@@ -2718,6 +2804,11 @@
     "2026-12-18",
     4,
     265
+   ],
+   [
+    "2026-12-19",
+    5,
+    718
    ]
   ]
  },
@@ -3125,7 +3216,14 @@
   "last_seen": "2026-12-08",
   "stars_first": 3851,
   "status": "actief",
-  "topics": [],
+  "topics": [
+   "blackwell",
+   "cuda",
+   "llm-inference",
+   "local-llm",
+   "moe",
+   "nvidia"
+  ],
   "trending": [
    [
     "2026-12-07",
@@ -3514,7 +3612,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -3553,6 +3651,11 @@
     "2026-12-18",
     2,
     1347
+   ],
+   [
+    "2026-12-19",
+    1,
+    1243
    ]
   ]
  },
@@ -4113,7 +4216,7 @@
   "description": "An agentic skills framework & software development methodology that works.",
   "first_seen": "2026-11-17",
   "language": "Shell",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 318985,
   "status": "actief",
   "topics": [
@@ -4221,6 +4324,11 @@
     "2026-12-18",
     11,
     571
+   ],
+   [
+    "2026-12-19",
+    8,
+    712
    ]
   ]
  },
@@ -4291,7 +4399,7 @@
   "description": "OpenAI Plugins",
   "first_seen": "2026-12-16",
   "language": "JavaScript",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 9187,
   "status": "actief",
   "topics": [],
@@ -4310,6 +4418,11 @@
     "2026-12-18",
     1,
     1248
+   ],
+   [
+    "2026-12-19",
+    3,
+    1136
    ]
   ]
  },
@@ -4427,6 +4540,23 @@
     "2026-12-04",
     8,
     126
+   ]
+  ]
+ },
+ "php/php-src": {
+  "description": "The PHP Interpreter",
+  "first_seen": "2026-12-19",
+  "homepage": "https://www.php.net",
+  "language": "C",
+  "last_seen": "2026-12-19",
+  "stars_first": 42012,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-19",
+    4,
+    24
    ]
   ]
  },
@@ -4710,7 +4840,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://linkedin.com/in/shanraisshan",
   "language": "HTML",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "stars_first": 70873,
   "status": "actief",
   "topics": [
@@ -4738,6 +4868,11 @@
     "2026-12-18",
     3,
     1265
+   ],
+   [
+    "2026-12-19",
+    7,
+    1184
    ]
   ]
  },
@@ -5154,6 +5289,30 @@
    ]
   ]
  },
+ "unitycatalog/unitycatalog": {
+  "description": "Open, Multi-modal Catalog for Data & AI",
+  "first_seen": "2026-12-19",
+  "homepage": "https://unitycatalog.io/",
+  "language": "Java",
+  "last_seen": "2026-12-19",
+  "stars_first": 4156,
+  "status": "actief",
+  "topics": [
+   "apache-iceberg",
+   "apache-spark",
+   "catalog-managed-tables",
+   "delta-lake",
+   "iceberg-rest-catalog",
+   "unity-catalog"
+  ],
+  "trending": [
+   [
+    "2026-12-19",
+    9,
+    68
+   ]
+  ]
+ },
  "unslothai/unsloth": {
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "first_seen": "2026-12-05",
@@ -5242,7 +5401,7 @@
   "first_seen": "2026-12-16",
   "homepage": "https://docs.vllm.ai/projects/ascend",
   "language": "Python",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
   "stars_first": 3319,
   "status": "actief",
   "topics": [
@@ -5265,6 +5424,11 @@
     "2026-12-17",
     10,
     6
+   ],
+   [
+    "2026-12-19",
+    12,
+    22
    ]
   ]
  },

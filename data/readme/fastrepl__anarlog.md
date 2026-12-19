@@ -1,0 +1,52 @@
+anarlog 
+
+  The local-first, open-source AI notepad for meetings.  
+
+     Website 
+    &nbsp;•&nbsp;
+     Download 
+    &nbsp;•&nbsp;
+     Docs 
+    &nbsp;•&nbsp;
+     EU &amp; GDPR 
+    &nbsp;•&nbsp;
+     Security 
+    &nbsp;•&nbsp;
+     Discord 
+    &nbsp;•&nbsp;
+     r/anarlog 
+    &nbsp;•&nbsp;
+     @anarlogapp 
+
+anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.
+
+On macOS 15 or later:
+
+```bash
+brew install --cask anarlog
+```
+
+Windows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is under [Install](#install).
+
+## Install
+
+| Platform                                     | How to install                                                                                                                       | Status |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| macOS 15 or later (Apple Silicon or Intel)   | `brew install --cask anarlog`, or the DMG from [anarlog.so/download](https://anarlog.so/download)                                     |        |
+| Linux: Debian, Ubuntu                        | Signed APT repository, [commands below](#apt-repository-debian-and-ubuntu)                                                           | Beta   |
+| Linux: AppImage, `.deb`, Arch Linux PKGBUILD | [anarlog.so/download](https://anarlog.so/download) and the [desktop installation guide](https://docs.anarlog.so/desktop-installation) | Beta   |
+| Windows x64                                  | Installer or Microsoft Store from [anarlog.so/download](https://anarlog.so/download)                                                 | Beta   |
+
+Every release, with a SHA-256 checksum for each build, is on [GitHub Releases](https://github.com/fastrepl/anarlog/releases/latest).
+
+Live on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.
+
+### APT repository (Debian and Ubuntu)
+
+```bash
+sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc \
+  | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null
+sudo chmod a+r /etc/apt/keyrings/anarlog.asc
+
+sudo tee /etc/apt/sources.list.d/anarlog.sources > /dev/null
