@@ -1,4 +1,30 @@
 {
+ "0x4m4/hexstrike-ai": {
+  "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+  "first_seen": "2026-12-20",
+  "homepage": "https://www.hexstrike.com/",
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "stars_first": 15965,
+  "status": "actief",
+  "topics": [
+   "0x4m4",
+   "ai",
+   "ai-agents",
+   "ai-cybersecurity",
+   "ai-hacking",
+   "ai-penetration-testing",
+   "ai-security-tool",
+   "artificial-intelligence"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    10,
+    299
+   ]
+  ]
+ },
  "AlexsJones/llmfit": {
   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "first_seen": "2026-12-13",
@@ -477,6 +503,58 @@
    ]
   ]
  },
+ "HKUDS/Vibe-Trading": {
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "first_seen": "2026-12-20",
+  "homepage": "https://vibetrading.wiki/",
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "stars_first": 40918,
+  "status": "actief",
+  "topics": [
+   "backtesting",
+   "multi-agent",
+   "quantitative-finance",
+   "trading",
+   "ai-agent",
+   "algorithmic-trading",
+   "fintech",
+   "llm"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    14,
+    78
+   ]
+  ]
+ },
+ "HiveForensics-AI/knolo-core": {
+  "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+  "first_seen": "2026-12-20",
+  "homepage": "https://knolo.org",
+  "language": "JavaScript",
+  "last_seen": "2026-12-20",
+  "stars_first": 579,
+  "status": "actief",
+  "topics": [
+   "deterministic-search",
+   "knolo",
+   "agent-skills",
+   "ai-agents",
+   "knowledge-bases",
+   "knowledge-sharing",
+   "llm",
+   "local-first-ai"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    4,
+    21
+   ]
+  ]
+ },
  "Infisical/infisical": {
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
   "first_seen": "2026-12-05",
@@ -599,7 +677,7 @@
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "first_seen": "2026-12-19",
   "language": "TypeScript",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "stars_first": 4497,
   "status": "actief",
   "topics": [
@@ -615,6 +693,11 @@
     "2026-12-19",
     2,
     677
+   ],
+   [
+    "2026-12-20",
+    2,
+    1319
    ]
   ]
  },
@@ -737,7 +820,7 @@
   "first_seen": "2026-12-19",
   "homepage": "https://developer.nvidia.com/physicsnemo",
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "stars_first": 3920,
   "status": "actief",
   "topics": [
@@ -755,6 +838,11 @@
     "2026-12-19",
     13,
     38
+   ],
+   [
+    "2026-12-20",
+    8,
+    304
    ]
   ]
  },
@@ -1569,6 +1657,22 @@
    ]
   ]
  },
+ "antirez/ds4": {
+  "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "first_seen": "2026-12-20",
+  "language": "C",
+  "last_seen": "2026-12-20",
+  "stars_first": 24936,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-20",
+    9,
+    77
+   ]
+  ]
+ },
  "antoniaci/blackbird": {
   "description": "An OSINT tool to search for accounts by username and email in social networks.",
   "first_seen": "2026-12-13",
@@ -2000,7 +2104,7 @@
   "first_seen": "2026-12-18",
   "homepage": "https://comma.ai/openpilot",
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "stars_first": 65599,
   "status": "actief",
   "topics": [
@@ -2018,6 +2122,11 @@
     "2026-12-19",
     6,
     719
+   ],
+   [
+    "2026-12-20",
+    6,
+    382
    ]
   ]
  },
@@ -2417,7 +2526,7 @@
   "first_seen": "2026-12-19",
   "homepage": "https://anarlog.so",
   "language": "Rust",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "stars_first": 10770,
   "status": "actief",
   "topics": [
@@ -2435,6 +2544,11 @@
     "2026-12-19",
     10,
     24
+   ],
+   [
+    "2026-12-20",
+    7,
+    595
    ]
   ]
  },
@@ -2791,7 +2905,7 @@
   "first_seen": "2026-12-18",
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "stars_first": 6290,
   "status": "actief",
   "topics": [
@@ -2809,6 +2923,11 @@
     "2026-12-19",
     5,
     718
+   ],
+   [
+    "2026-12-20",
+    13,
+    464
    ]
   ]
  },
@@ -2941,6 +3060,28 @@
     "2026-11-18",
     9,
     1529
+   ]
+  ]
+ },
+ "google/GNM": {
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "first_seen": "2026-12-20",
+  "homepage": "https://google.github.io/GNM/",
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "stars_first": 3431,
+  "status": "actief",
+  "topics": [
+   "3dmm",
+   "gnm",
+   "parametric-model",
+   "digital-human"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    1,
+    351
    ]
   ]
  },
@@ -3153,6 +3294,32 @@
     "2026-12-17",
     8,
     1040
+   ]
+  ]
+ },
+ "immich-app/immich": {
+  "description": "High performance self-hosted photo and video management solution.",
+  "first_seen": "2026-12-20",
+  "homepage": "https://immich.app",
+  "language": "TypeScript",
+  "last_seen": "2026-12-20",
+  "stars_first": 122559,
+  "status": "actief",
+  "topics": [
+   "backup-tool",
+   "mobile-app",
+   "photo-gallery",
+   "photos",
+   "self-hosted",
+   "videos",
+   "flutter",
+   "nestjs"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    12,
+    165
    ]
   ]
  },
@@ -3612,7 +3779,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -3656,6 +3823,11 @@
     "2026-12-19",
     1,
     1243
+   ],
+   [
+    "2026-12-20",
+    5,
+    1170
    ]
   ]
  },
@@ -3934,7 +4106,7 @@
    "tiktok",
    "agent-skills",
    "artificial-intelligence",
-   "bot"
+   "llms"
   ],
   "trending": [
    [
@@ -4819,6 +4991,32 @@
    ]
   ]
  },
+ "seemoo-lab/openhaystack": {
+  "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+  "first_seen": "2026-12-20",
+  "homepage": "https://owlink.org",
+  "language": "Swift",
+  "last_seen": "2026-12-20",
+  "stars_first": 15127,
+  "status": "actief",
+  "topics": [
+   "apple",
+   "offline-finding",
+   "bluetooth",
+   "microbit",
+   "location-tracker",
+   "macos",
+   "find-my",
+   "airtag"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    11,
+    128
+   ]
+  ]
+ },
  "shadcn/improve": {
   "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
   "first_seen": "2026-11-11",
@@ -4935,6 +5133,32 @@
     "2026-12-16",
     8,
     76
+   ]
+  ]
+ },
+ "sickn33/agentic-awesome-skills": {
+  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "first_seen": "2026-12-20",
+  "homepage": "https://aaskills.tech/",
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "stars_first": 52381,
+  "status": "actief",
+  "topics": [
+   "agentic-skills",
+   "ai-agents",
+   "antigravity",
+   "claude-code",
+   "mcp",
+   "ai-workflows",
+   "codex-cli",
+   "developer-tools"
+  ],
+  "trending": [
+   [
+    "2026-12-20",
+    3,
+    91
    ]
   ]
  },
