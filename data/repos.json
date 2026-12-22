@@ -30,7 +30,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://jcode.sh",
   "language": "Rust",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 23284,
   "status": "actief",
   "topics": [
@@ -48,6 +48,11 @@
     "2026-12-21",
     11,
     180
+   ],
+   [
+    "2026-12-22",
+    13,
+    336
    ]
   ]
  },
@@ -534,7 +539,7 @@
   "first_seen": "2026-12-20",
   "homepage": "https://vibetrading.wiki/",
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 40918,
   "status": "actief",
   "topics": [
@@ -557,6 +562,11 @@
     "2026-12-21",
     7,
     302
+   ],
+   [
+    "2026-12-22",
+    7,
+    829
    ]
   ]
  },
@@ -652,6 +662,32 @@
    ]
   ]
  },
+ "Jakubantalik/transitions.dev": {
+  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "first_seen": "2026-12-22",
+  "homepage": "https://transitions.dev/",
+  "language": "HTML",
+  "last_seen": "2026-12-22",
+  "stars_first": 7208,
+  "status": "actief",
+  "topics": [
+   "design",
+   "motion",
+   "product",
+   "ui-design",
+   "ux",
+   "ux-design",
+   "skill",
+   "motionskill"
+  ],
+  "trending": [
+   [
+    "2026-12-22",
+    18,
+    110
+   ]
+  ]
+ },
  "JuliusBrussee/caveman": {
   "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
   "first_seen": "2026-11-15",
@@ -738,7 +774,7 @@
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "first_seen": "2026-12-19",
   "language": "TypeScript",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 4497,
   "status": "actief",
   "topics": [
@@ -764,6 +800,11 @@
     "2026-12-21",
     2,
     1919
+   ],
+   [
+    "2026-12-22",
+    20,
+    1932
    ]
   ]
  },
@@ -798,7 +839,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://designcode.io",
   "language": "HTML",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 11947,
   "status": "actief",
   "topics": [],
@@ -807,6 +848,11 @@
     "2026-12-21",
     16,
     462
+   ],
+   [
+    "2026-12-22",
+    12,
+    918
    ]
   ]
  },
@@ -867,6 +913,23 @@
    ]
   ]
  },
+ "NVIDIA/NOCA": {
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "first_seen": "2026-12-22",
+  "homepage": "https://docs.nvidia.com/noca/docs/overview",
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "stars_first": 7104,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-22",
+    1,
+    3282
+   ]
+  ]
+ },
  "NVIDIA/SkillEvaluator": {
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
   "first_seen": "2026-11-16",
@@ -903,7 +966,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://discord.gg/uVch4puUCs",
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 11229,
   "status": "actief",
   "topics": [
@@ -918,6 +981,11 @@
     "2026-12-21",
     8,
     647
+   ],
+   [
+    "2026-12-22",
+    8,
+    1024
    ]
   ]
  },
@@ -1658,7 +1726,7 @@
   "first_seen": "2026-11-13",
   "homepage": "https://open-codereview.ai",
   "language": "Go",
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-22",
   "stars_first": 50158,
   "status": "actief",
   "topics": [
@@ -1694,6 +1762,11 @@
     "2026-11-17",
     3,
     764
+   ],
+   [
+    "2026-12-22",
+    10,
+    55
    ]
   ]
  },
@@ -2414,7 +2487,7 @@
   "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
   "first_seen": "2026-12-21",
   "language": "C++",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 11335,
   "status": "actief",
   "topics": [
@@ -2429,6 +2502,11 @@
     "2026-12-21",
     14,
     86
+   ],
+   [
+    "2026-12-22",
+    3,
+    568
    ]
   ]
  },
@@ -2493,6 +2571,22 @@
     "2026-11-08",
     15,
     123
+   ]
+  ]
+ },
+ "earendil-works/pi": {
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "first_seen": "2026-12-22",
+  "language": "TypeScript",
+  "last_seen": "2026-12-22",
+  "stars_first": 128268,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-22",
+    17,
+    310
    ]
   ]
  },
@@ -2669,7 +2763,7 @@
   "first_seen": "2026-12-19",
   "homepage": "https://anarlog.so",
   "language": "Rust",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 10770,
   "status": "actief",
   "topics": [
@@ -2697,6 +2791,11 @@
     "2026-12-21",
     6,
     791
+   ],
+   [
+    "2026-12-22",
+    16,
+    803
    ]
   ]
  },
@@ -3181,6 +3280,22 @@
    ]
   ]
  },
+ "google-research/harness2": {
+  "description": "",
+  "first_seen": "2026-12-22",
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "stars_first": 31946,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-22",
+    9,
+    941
+   ]
+  ]
+ },
  "google-research/paper-orchestra": {
   "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
   "first_seen": "2026-11-16",
@@ -3216,7 +3331,7 @@
   "first_seen": "2026-12-20",
   "homepage": "https://google.github.io/GNM/",
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 3431,
   "status": "actief",
   "topics": [
@@ -3235,6 +3350,11 @@
     "2026-12-21",
     3,
     1826
+   ],
+   [
+    "2026-12-22",
+    2,
+    2300
    ]
   ]
  },
@@ -3242,7 +3362,7 @@
   "description": "Agent Skills for Google products and technologies",
   "first_seen": "2026-11-07",
   "language": "Python",
-  "last_seen": "2026-11-08",
+  "last_seen": "2026-12-22",
   "stars_first": 23280,
   "status": "actief",
   "topics": [
@@ -3260,6 +3380,11 @@
     "2026-11-08",
     3,
     443
+   ],
+   [
+    "2026-12-22",
+    5,
+    109
    ]
   ]
  },
@@ -3284,6 +3409,32 @@
     "2026-12-08",
     19,
     28
+   ]
+  ]
+ },
+ "hacksider/Deep-Live-Cam": {
+  "description": "real time face swap and one-click video deepfake with only a single image",
+  "first_seen": "2026-12-22",
+  "homepage": "https://deeplivecam.net/",
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "stars_first": 100296,
+  "status": "actief",
+  "topics": [
+   "ai-face",
+   "deepfake",
+   "video-deepfake",
+   "deepfake-webcam",
+   "fake-webcam",
+   "realtime-deepfake",
+   "realtime-face-changer",
+   "faceswap"
+  ],
+  "trending": [
+   [
+    "2026-12-22",
+    21,
+    412
    ]
   ]
  },
@@ -3728,6 +3879,23 @@
     "2026-11-16",
     15,
     331
+   ]
+  ]
+ },
+ "kalil0321/reverse-api-engineer": {
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "first_seen": "2026-12-22",
+  "homepage": "https://reverseapi.dev",
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "stars_first": 6913,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-22",
+    4,
+    341
    ]
   ]
  },
@@ -4380,6 +4548,32 @@
    ]
   ]
  },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "first_seen": "2026-12-22",
+  "homepage": "https://www.uupm.cc/",
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "stars_first": 166683,
+  "status": "actief",
+  "topics": [
+   "ai-skills",
+   "antigravity",
+   "claude",
+   "claude-code",
+   "command-line",
+   "copilot",
+   "cursor-ai",
+   "html5"
+  ],
+  "trending": [
+   [
+    "2026-12-22",
+    15,
+    415
+   ]
+  ]
+ },
  "nginx/nginx": {
   "description": "The official NGINX Open Source repository.",
   "first_seen": "2026-11-19",
@@ -4772,7 +4966,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://openhack.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 3505,
   "status": "actief",
   "topics": [
@@ -4790,6 +4984,11 @@
     "2026-12-21",
     4,
     511
+   ],
+   [
+    "2026-12-22",
+    11,
+    1088
    ]
   ]
  },
@@ -5342,11 +5541,11 @@
   ]
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "first_seen": "2026-12-20",
   "homepage": "https://aaskills.tech/",
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "stars_first": 52381,
   "status": "actief",
   "topics": [
@@ -5369,6 +5568,11 @@
     "2026-12-21",
     1,
     752
+   ],
+   [
+    "2026-12-22",
+    6,
+    826
    ]
   ]
  },
@@ -5692,6 +5896,31 @@
    ]
   ]
  },
+ "twbs/bootstrap": {
+  "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+  "first_seen": "2026-12-22",
+  "homepage": "https://getbootstrap.com",
+  "language": "JavaScript",
+  "last_seen": "2026-12-22",
+  "stars_first": 175240,
+  "status": "actief",
+  "topics": [
+   "css",
+   "bootstrap",
+   "javascript",
+   "html",
+   "scss",
+   "css-framework",
+   "sass"
+  ],
+  "trending": [
+   [
+    "2026-12-22",
+    14,
+    16
+   ]
+  ]
+ },
  "twobirdsfly/Hentai-Park": {
   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
   "first_seen": "2026-12-12",
@@ -5827,6 +6056,29 @@
     "2026-11-11",
     6,
     712
+   ]
+  ]
+ },
+ "vitejs/vite": {
+  "description": "Next generation frontend tooling. It's fast!",
+  "first_seen": "2026-12-22",
+  "homepage": "http://vite.dev",
+  "language": "TypeScript",
+  "last_seen": "2026-12-22",
+  "stars_first": 84638,
+  "status": "actief",
+  "topics": [
+   "vite",
+   "hmr",
+   "frontend",
+   "build-tool",
+   "dev-server"
+  ],
+  "trending": [
+   [
+    "2026-12-22",
+    19,
+    32
    ]
   ]
  },
