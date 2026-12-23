@@ -30,7 +30,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://jcode.sh",
   "language": "Rust",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 23284,
   "status": "actief",
   "topics": [
@@ -53,6 +53,11 @@
     "2026-12-22",
     13,
     336
+   ],
+   [
+    "2026-12-23",
+    12,
+    269
    ]
   ]
  },
@@ -539,7 +544,7 @@
   "first_seen": "2026-12-20",
   "homepage": "https://vibetrading.wiki/",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 40918,
   "status": "actief",
   "topics": [
@@ -567,6 +572,11 @@
     "2026-12-22",
     7,
     829
+   ],
+   [
+    "2026-12-23",
+    6,
+    744
    ]
   ]
  },
@@ -604,6 +614,7 @@
  "HuskerMinion/techo5": {
   "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
   "first_seen": "2026-12-21",
+  "homepage": "https://github.com/HuskerMinion/techo5/blob/main/docs/show-quick-start.md",
   "language": "Go",
   "last_seen": "2026-12-21",
   "stars_first": 1531,
@@ -667,7 +678,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://transitions.dev/",
   "language": "HTML",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 7208,
   "status": "actief",
   "topics": [
@@ -685,6 +696,11 @@
     "2026-12-22",
     18,
     110
+   ],
+   [
+    "2026-12-23",
+    17,
+    495
    ]
   ]
  },
@@ -774,7 +790,7 @@
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "first_seen": "2026-12-19",
   "language": "TypeScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 4497,
   "status": "actief",
   "topics": [
@@ -805,6 +821,11 @@
     "2026-12-22",
     20,
     1932
+   ],
+   [
+    "2026-12-23",
+    19,
+    1287
    ]
   ]
  },
@@ -839,7 +860,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://designcode.io",
   "language": "HTML",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 11947,
   "status": "actief",
   "topics": [],
@@ -853,6 +874,11 @@
     "2026-12-22",
     12,
     918
+   ],
+   [
+    "2026-12-23",
+    11,
+    571
    ]
   ]
  },
@@ -918,7 +944,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://docs.nvidia.com/noca/docs/overview",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 7104,
   "status": "actief",
   "topics": [],
@@ -927,6 +953,11 @@
     "2026-12-22",
     1,
     3282
+   ],
+   [
+    "2026-12-23",
+    1,
+    2976
    ]
   ]
  },
@@ -966,7 +997,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://discord.gg/uVch4puUCs",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 11229,
   "status": "actief",
   "topics": [
@@ -986,6 +1017,11 @@
     "2026-12-22",
     8,
     1024
+   ],
+   [
+    "2026-12-23",
+    7,
+    508
    ]
   ]
  },
@@ -1726,7 +1762,7 @@
   "first_seen": "2026-11-13",
   "homepage": "https://open-codereview.ai",
   "language": "Go",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 50158,
   "status": "actief",
   "topics": [
@@ -1767,6 +1803,11 @@
     "2026-12-22",
     10,
     55
+   ],
+   [
+    "2026-12-23",
+    9,
+    419
    ]
   ]
  },
@@ -2487,7 +2528,7 @@
   "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
   "first_seen": "2026-12-21",
   "language": "C++",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 11335,
   "status": "actief",
   "topics": [
@@ -2507,6 +2548,11 @@
     "2026-12-22",
     3,
     568
+   ],
+   [
+    "2026-12-23",
+    3,
+    494
    ]
   ]
  },
@@ -2578,7 +2624,7 @@
   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
   "first_seen": "2026-12-22",
   "language": "TypeScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 128268,
   "status": "actief",
   "topics": [],
@@ -2587,6 +2633,11 @@
     "2026-12-22",
     17,
     310
+   ],
+   [
+    "2026-12-23",
+    16,
+    534
    ]
   ]
  },
@@ -2763,7 +2814,7 @@
   "first_seen": "2026-12-19",
   "homepage": "https://anarlog.so",
   "language": "Rust",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 10770,
   "status": "actief",
   "topics": [
@@ -2796,6 +2847,11 @@
     "2026-12-22",
     16,
     803
+   ],
+   [
+    "2026-12-23",
+    15,
+    648
    ]
   ]
  },
@@ -3284,7 +3340,7 @@
   "description": "",
   "first_seen": "2026-12-22",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 31946,
   "status": "actief",
   "topics": [],
@@ -3293,6 +3349,11 @@
     "2026-12-22",
     9,
     941
+   ],
+   [
+    "2026-12-23",
+    8,
+    839
    ]
   ]
  },
@@ -3331,7 +3392,7 @@
   "first_seen": "2026-12-20",
   "homepage": "https://google.github.io/GNM/",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 3431,
   "status": "actief",
   "topics": [
@@ -3355,6 +3416,11 @@
     "2026-12-22",
     2,
     2300
+   ],
+   [
+    "2026-12-23",
+    2,
+    1059
    ]
   ]
  },
@@ -3362,7 +3428,7 @@
   "description": "Agent Skills for Google products and technologies",
   "first_seen": "2026-11-07",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 23280,
   "status": "actief",
   "topics": [
@@ -3385,6 +3451,11 @@
     "2026-12-22",
     5,
     109
+   ],
+   [
+    "2026-12-23",
+    4,
+    430
    ]
   ]
  },
@@ -3417,7 +3488,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://deeplivecam.net/",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 100296,
   "status": "actief",
   "topics": [
@@ -3435,6 +3506,11 @@
     "2026-12-22",
     21,
     412
+   ],
+   [
+    "2026-12-23",
+    20,
+    858
    ]
   ]
  },
@@ -4553,7 +4629,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://www.uupm.cc/",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 166683,
   "status": "actief",
   "topics": [
@@ -4571,6 +4647,11 @@
     "2026-12-22",
     15,
     415
+   ],
+   [
+    "2026-12-23",
+    14,
+    1255
    ]
   ]
  },
@@ -4966,7 +5047,7 @@
   "first_seen": "2026-12-21",
   "homepage": "https://openhack.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 3505,
   "status": "actief",
   "topics": [
@@ -4989,6 +5070,11 @@
     "2026-12-22",
     11,
     1088
+   ],
+   [
+    "2026-12-23",
+    10,
+    821
    ]
   ]
  },
@@ -5541,11 +5627,11 @@
   ]
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "first_seen": "2026-12-20",
   "homepage": "https://aaskills.tech/",
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 52381,
   "status": "actief",
   "topics": [
@@ -5573,6 +5659,11 @@
     "2026-12-22",
     6,
     826
+   ],
+   [
+    "2026-12-23",
+    5,
+    539
    ]
   ]
  },
@@ -5901,7 +5992,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://getbootstrap.com",
   "language": "JavaScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 175240,
   "status": "actief",
   "topics": [
@@ -5918,6 +6009,11 @@
     "2026-12-22",
     14,
     16
+   ],
+   [
+    "2026-12-23",
+    13,
+    310
    ]
   ]
  },
@@ -6064,7 +6160,7 @@
   "first_seen": "2026-12-22",
   "homepage": "http://vite.dev",
   "language": "TypeScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "stars_first": 84638,
   "status": "actief",
   "topics": [
@@ -6079,6 +6175,11 @@
     "2026-12-22",
     19,
     32
+   ],
+   [
+    "2026-12-23",
+    18,
+    291
    ]
   ]
  },
