@@ -1,4 +1,29 @@
 {
+ "0x0funky/agent-sprite-forge": {
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "first_seen": "2026-12-25",
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "stars_first": 7164,
+  "status": "actief",
+  "topics": [
+   "agent-skills",
+   "codex",
+   "pixel-art",
+   "sprite-generator",
+   "claude-code",
+   "grok-build",
+   "antigravity",
+   "gemini"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    14,
+    127
+   ]
+  ]
+ },
  "0x4m4/hexstrike-ai": {
   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
   "first_seen": "2026-12-20",
@@ -176,7 +201,7 @@
   "first_seen": "2026-12-24",
   "homepage": "https://docs.litellm.ai/docs/",
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 65659,
   "status": "actief",
   "topics": [
@@ -194,6 +219,11 @@
     "2026-12-24",
     11,
     80
+   ],
+   [
+    "2026-12-25",
+    13,
+    267
    ]
   ]
  },
@@ -408,6 +438,30 @@
     "2026-12-13",
     2,
     1323
+   ]
+  ]
+ },
+ "Gamer92000/echo-dot-assist": {
+  "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+  "first_seen": "2026-12-25",
+  "language": "C",
+  "last_seen": "2026-12-25",
+  "stars_first": 3509,
+  "status": "actief",
+  "topics": [
+   "assist",
+   "echo-dot",
+   "esphome-api",
+   "home-assistant",
+   "music-assistant",
+   "sendspin",
+   "voice-assistant"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    8,
+    308
    ]
   ]
  },
@@ -1324,6 +1378,32 @@
    ]
   ]
  },
+ "Thysrael/Horizon": {
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "first_seen": "2026-12-25",
+  "homepage": "https://www.horizon1123.top",
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "stars_first": 17466,
+  "status": "actief",
+  "topics": [
+   "aggregator",
+   "news",
+   "llm",
+   "python",
+   "mcp",
+   "openclaw",
+   "feishu-bot",
+   "webhook"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    1,
+    361
+   ]
+  ]
+ },
  "Tracer-Cloud/opensre": {
   "description": "The open-source agent for CI/CD reliability.",
   "first_seen": "2026-11-19",
@@ -1793,7 +1873,7 @@
   "first_seen": "2026-11-13",
   "homepage": "https://open-codereview.ai",
   "language": "Go",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 50158,
   "status": "actief",
   "topics": [
@@ -1844,6 +1924,11 @@
     "2026-12-24",
     10,
     414
+   ],
+   [
+    "2026-12-25",
+    4,
+    455
    ]
   ]
  },
@@ -2046,6 +2131,32 @@
     "2026-12-19",
     11,
     323
+   ]
+  ]
+ },
+ "armanlife/arman-vpn-client": {
+  "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+  "first_seen": "2026-12-25",
+  "homepage": "https://t.me/ArmanVPNClient",
+  "language": "Go",
+  "last_seen": "2026-12-25",
+  "stars_first": 2152,
+  "status": "actief",
+  "topics": [
+   "android-vpn",
+   "free-to-use",
+   "vpn-client",
+   "fastly",
+   "firefox-vpn",
+   "unofficial",
+   "masque",
+   "vpn"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    11,
+    396
    ]
   ]
  },
@@ -2347,6 +2458,58 @@
     "2026-12-04",
     9,
     759
+   ]
+  ]
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+  "first_seen": "2026-12-25",
+  "homepage": "go.chimneys.ai",
+  "language": "Dart",
+  "last_seen": "2026-12-25",
+  "stars_first": 76407,
+  "status": "actief",
+  "topics": [
+   "ai-agent",
+   "android",
+   "android-app",
+   "coding-agent",
+   "deepseek",
+   "deepseek-harness",
+   "dsh",
+   "dsh-tui"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    2,
+    2386
+   ]
+  ]
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+  "first_seen": "2026-12-25",
+  "homepage": "https://tui.chimneys.ai/",
+  "language": "TypeScript",
+  "last_seen": "2026-12-25",
+  "stars_first": 9490,
+  "status": "actief",
+  "topics": [
+   "claude-code",
+   "coding-agent",
+   "deepseek",
+   "deepseek-harness",
+   "dsh-plugin",
+   "ink",
+   "react",
+   "terminal"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    9,
+    55
    ]
   ]
  },
@@ -3300,7 +3463,7 @@
   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
   "first_seen": "2026-12-24",
   "language": "JavaScript",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 8911,
   "status": "actief",
   "topics": [],
@@ -3309,6 +3472,11 @@
     "2026-12-24",
     2,
     550
+   ],
+   [
+    "2026-12-25",
+    3,
+    882
    ]
   ]
  },
@@ -4082,7 +4250,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://reverseapi.dev",
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 6913,
   "status": "actief",
   "topics": [],
@@ -4096,6 +4264,11 @@
     "2026-12-24",
     7,
     851
+   ],
+   [
+    "2026-12-25",
+    7,
+    1522
    ]
   ]
  },
@@ -4612,6 +4785,32 @@
    ]
   ]
  },
+ "mlflow/mlflow": {
+  "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+  "first_seen": "2026-12-25",
+  "homepage": "https://mlflow.org",
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "stars_first": 30103,
+  "status": "actief",
+  "topics": [
+   "machine-learning",
+   "ai",
+   "mlflow",
+   "apache-spark",
+   "model-management",
+   "agentops",
+   "agents",
+   "evaluation"
+  ],
+  "trending": [
+   [
+    "2026-12-25",
+    5,
+    95
+   ]
+  ]
+ },
  "mvanhorn/last30days-skill": {
   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
   "first_seen": "2026-11-16",
@@ -4753,7 +4952,7 @@
   "first_seen": "2026-12-22",
   "homepage": "https://www.uupm.cc/",
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 166683,
   "status": "actief",
   "topics": [
@@ -4781,6 +4980,11 @@
     "2026-12-24",
     1,
     1249
+   ],
+   [
+    "2026-12-25",
+    6,
+    1963
    ]
   ]
  },
@@ -5330,7 +5534,7 @@
   "first_seen": "2026-12-24",
   "homepage": "https://t3.codes",
   "language": "TypeScript",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 110313,
   "status": "actief",
   "topics": [
@@ -5348,6 +5552,11 @@
     "2026-12-24",
     14,
     1050
+   ],
+   [
+    "2026-12-25",
+    15,
+    1283
    ]
   ]
  },
@@ -5453,7 +5662,7 @@
   "first_seen": "2026-12-24",
   "homepage": "https://pydantic.dev/docs/monty/",
   "language": "Rust",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "stars_first": 9731,
   "status": "actief",
   "topics": [
@@ -5467,6 +5676,11 @@
     "2026-12-24",
     16,
     124
+   ],
+   [
+    "2026-12-25",
+    10,
+    281
    ]
   ]
  },
@@ -5984,7 +6198,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://www.openui.com",
   "language": "TypeScript",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-25",
   "stars_first": 17736,
   "status": "actief",
   "topics": [
@@ -6017,6 +6231,11 @@
     "2026-12-08",
     8,
     1182
+   ],
+   [
+    "2026-12-25",
+    12,
+    301
    ]
   ]
  },
