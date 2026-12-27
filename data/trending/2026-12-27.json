@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-27",
+ "fetched_at": "2026-12-27T12:04+01:00",
+ "items": [
+  {
+   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "forks": 2769,
+   "language": "Python",
+   "rank": 1,
+   "repo": "Thysrael/Horizon",
+   "stars": 20229,
+   "stars_today": 1276
+  },
+  {
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "forks": 793,
+   "language": "Python",
+   "rank": 2,
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 8427,
+   "stars_today": 770
+  },
+  {
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "forks": 11398,
+   "language": "Python",
+   "rank": 3,
+   "repo": "Panniantong/Agent-Reach",
+   "stars": 125689,
+   "stars_today": 1925
+  },
+  {
+   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "forks": 1129,
+   "language": "Python",
+   "rank": 4,
+   "repo": "sergebulaev/linkedin-skills",
+   "stars": 7559,
+   "stars_today": 679
+  },
+  {
+   "description": "Google's Operations Research tools:",
+   "forks": 2711,
+   "language": "C++",
+   "rank": 5,
+   "repo": "google/or-tools",
+   "stars": 15640,
+   "stars_today": 645
+  },
+  {
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "forks": 7085,
+   "language": "Python",
+   "rank": 6,
+   "repo": "opendatalab/MinerU",
+   "stars": 86705,
+   "stars_today": 962
+  },
+  {
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "forks": 679,
+   "language": "JavaScript",
+   "rank": 7,
+   "repo": "google-gemini/demolab",
+   "stars": 10990,
+   "stars_today": 505
+  },
+  {
+   "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "forks": 14079,
+   "language": "Python",
+   "rank": 8,
+   "repo": "openai/whisper",
+   "stars": 115872,
+   "stars_today": 148
+  },
+  {
+   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "forks": 1379,
+   "language": "JavaScript",
+   "rank": 9,
+   "repo": "HeyPuter/everything",
+   "stars": 12934,
+   "stars_today": 1465
+  },
+  {
+   "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "forks": 211,
+   "language": "TypeScript",
+   "rank": 10,
+   "repo": "lusor-ai/lusor",
+   "stars": 1270,
+   "stars_today": 46
+  },
+  {
+   "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "forks": 804,
+   "language": "Python",
+   "rank": 11,
+   "repo": "NVIDIA/warp",
+   "stars": 7729,
+   "stars_today": 208
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
