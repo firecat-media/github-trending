@@ -3,7 +3,7 @@
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "first_seen": "2026-12-25",
   "language": "Python",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 7164,
   "status": "actief",
   "topics": [
@@ -31,6 +31,11 @@
     "2026-12-27",
     2,
     770
+   ],
+   [
+    "2026-12-28",
+    1,
+    1490
    ]
   ]
  },
@@ -242,7 +247,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-28",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -285,6 +290,11 @@
     "2026-12-18",
     10,
     1419
+   ],
+   [
+    "2026-12-28",
+    4,
+    1547
    ]
   ]
  },
@@ -1180,7 +1190,7 @@
   "first_seen": "2026-12-27",
   "homepage": "https://nvidia.github.io/warp/stable/",
   "language": "Python",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 7729,
   "status": "actief",
   "topics": [
@@ -1197,6 +1207,11 @@
     "2026-12-27",
     11,
     208
+   ],
+   [
+    "2026-12-28",
+    5,
+    680
    ]
   ]
  },
@@ -1277,7 +1292,7 @@
   "first_seen": "2026-12-27",
   "homepage": "https://agent-reach.ai",
   "language": "Python",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 125689,
   "status": "actief",
   "topics": [
@@ -1295,6 +1310,11 @@
     "2026-12-27",
     3,
     1925
+   ],
+   [
+    "2026-12-28",
+    8,
+    2228
    ]
   ]
  },
@@ -1484,11 +1504,11 @@
   ]
  },
  "Thysrael/Horizon": {
-  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
   "first_seen": "2026-12-25",
   "homepage": "https://www.horizon1123.top",
   "language": "Python",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 17466,
   "status": "actief",
   "topics": [
@@ -1511,6 +1531,11 @@
     "2026-12-27",
     1,
     1276
+   ],
+   [
+    "2026-12-28",
+    2,
+    1851
    ]
   ]
  },
@@ -3890,7 +3915,7 @@
   "first_seen": "2026-12-26",
   "homepage": "https://developers.google.com/optimization/",
   "language": "C++",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 14997,
   "status": "actief",
   "topics": [
@@ -3910,6 +3935,11 @@
     "2026-12-27",
     5,
     645
+   ],
+   [
+    "2026-12-28",
+    7,
+    604
    ]
   ]
  },
@@ -4632,7 +4662,7 @@
   "first_seen": "2026-12-27",
   "homepage": "https://lusor.ai",
   "language": "TypeScript",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 1270,
   "status": "actief",
   "topics": [
@@ -4650,6 +4680,11 @@
     "2026-12-27",
     10,
     46
+   ],
+   [
+    "2026-12-28",
+    6,
+    922
    ]
   ]
  },
@@ -5648,7 +5683,7 @@
   "first_seen": "2026-12-26",
   "homepage": "https://opendatalab.github.io/MinerU/",
   "language": "Python",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 85755,
   "status": "actief",
   "topics": [
@@ -5671,6 +5706,11 @@
     "2026-12-27",
     6,
     962
+   ],
+   [
+    "2026-12-28",
+    9,
+    1076
    ]
   ]
  },
@@ -6202,7 +6242,7 @@
   "first_seen": "2026-12-26",
   "homepage": "https://cccrafts.ai",
   "language": "Python",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "stars_first": 6883,
   "status": "actief",
   "topics": [
@@ -6225,6 +6265,11 @@
     "2026-12-27",
     4,
     679
+   ],
+   [
+    "2026-12-28",
+    10,
+    911
    ]
   ]
  },
@@ -6571,6 +6616,23 @@
     "2026-12-26",
     6,
     354
+   ]
+  ]
+ },
+ "thisnick/agent-wechat": {
+  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "first_seen": "2026-12-28",
+  "homepage": "https://thisnick.github.io/agent-wechat/",
+  "language": "Rust",
+  "last_seen": "2026-12-28",
+  "stars_first": 2914,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-28",
+    3,
+    1183
    ]
   ]
  },

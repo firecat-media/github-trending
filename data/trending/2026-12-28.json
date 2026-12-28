@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-28",
+ "fetched_at": "2026-12-28T13:57+01:00",
+ "items": [
+  {
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "forks": 884,
+   "language": "Python",
+   "rank": 1,
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 10040,
+   "stars_today": 1490
+  },
+  {
+   "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "forks": 2928,
+   "language": "Python",
+   "rank": 2,
+   "repo": "Thysrael/Horizon",
+   "stars": 22161,
+   "stars_today": 1851
+  },
+  {
+   "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "forks": 1359,
+   "language": "Rust",
+   "rank": 3,
+   "repo": "thisnick/agent-wechat",
+   "stars": 2914,
+   "stars_today": 1183
+  },
+  {
+   "description": "Autonomous Hacking Agent for Red Team",
+   "forks": 4702,
+   "language": "Python",
+   "rank": 4,
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 26908,
+   "stars_today": 1547
+  },
+  {
+   "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "forks": 854,
+   "language": "Python",
+   "rank": 5,
+   "repo": "NVIDIA/warp",
+   "stars": 8444,
+   "stars_today": 680
+  },
+  {
+   "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "forks": 369,
+   "language": "TypeScript",
+   "rank": 6,
+   "repo": "lusor-ai/lusor",
+   "stars": 2240,
+   "stars_today": 922
+  },
+  {
+   "description": "Google's Operations Research tools:",
+   "forks": 2780,
+   "language": "C++",
+   "rank": 7,
+   "repo": "google/or-tools",
+   "stars": 16286,
+   "stars_today": 604
+  },
+  {
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "forks": 11568,
+   "language": "Python",
+   "rank": 8,
+   "repo": "Panniantong/Agent-Reach",
+   "stars": 127985,
+   "stars_today": 2228
+  },
+  {
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "forks": 7137,
+   "language": "Python",
+   "rank": 9,
+   "repo": "opendatalab/MinerU",
+   "stars": 87848,
+   "stars_today": 1076
+  },
+  {
+   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "forks": 1178,
+   "language": "Python",
+   "rank": 10,
+   "repo": "sergebulaev/linkedin-skills",
+   "stars": 8522,
+   "stars_today": 911
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
