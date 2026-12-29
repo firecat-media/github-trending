@@ -3,7 +3,7 @@
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "first_seen": "2026-12-25",
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "stars_first": 7164,
   "status": "actief",
   "topics": [
@@ -36,6 +36,11 @@
     "2026-12-28",
     1,
     1490
+   ],
+   [
+    "2026-12-29",
+    1,
+    2028
    ]
   ]
  },
@@ -247,7 +252,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -295,6 +300,11 @@
     "2026-12-28",
     4,
     1547
+   ],
+   [
+    "2026-12-29",
+    2,
+    2514
    ]
   ]
  },
@@ -684,7 +694,7 @@
   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
   "first_seen": "2026-12-27",
   "language": "JavaScript",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-29",
   "stars_first": 12934,
   "status": "actief",
   "topics": [
@@ -701,6 +711,11 @@
     "2026-12-27",
     9,
     1465
+   ],
+   [
+    "2026-12-29",
+    10,
+    2380
    ]
   ]
  },
@@ -1246,7 +1261,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://hermesagent.com",
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-29",
   "stars_first": 270116,
   "status": "actief",
   "topics": [
@@ -1284,6 +1299,11 @@
     "2026-12-16",
     3,
     672
+   ],
+   [
+    "2026-12-29",
+    11,
+    365
    ]
   ]
  },
@@ -1292,7 +1312,7 @@
   "first_seen": "2026-12-27",
   "homepage": "https://agent-reach.ai",
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "stars_first": 125689,
   "status": "actief",
   "topics": [
@@ -1315,6 +1335,11 @@
     "2026-12-28",
     8,
     2228
+   ],
+   [
+    "2026-12-29",
+    7,
+    1682
    ]
   ]
  },
@@ -1508,7 +1533,7 @@
   "first_seen": "2026-12-25",
   "homepage": "https://www.horizon1123.top",
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "stars_first": 17466,
   "status": "actief",
   "topics": [
@@ -1536,6 +1561,11 @@
     "2026-12-28",
     2,
     1851
+   ],
+   [
+    "2026-12-29",
+    3,
+    1223
    ]
   ]
  },
@@ -2857,7 +2887,7 @@
  "danieldaeschle/rusty-teams": {
   "description": "A fast, native Microsoft Teams chat client.",
   "first_seen": "2026-12-16",
-  "homepage": "http://rusty-teams.app/",
+  "homepage": "https://rusty-teams.app/",
   "language": "Rust",
   "last_seen": "2026-12-18",
   "stars_first": 1851,
@@ -4232,10 +4262,36 @@
    ]
   ]
  },
+ "infiniflow/ragflow": {
+  "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+  "first_seen": "2026-12-29",
+  "homepage": "https://ragflow.io",
+  "language": "Go",
+  "last_seen": "2026-12-29",
+  "stars_first": 96398,
+  "status": "actief",
+  "topics": [
+   "ai",
+   "ai-agents",
+   "rag",
+   "retrieval-augmented-generation",
+   "agentic-ai",
+   "agentic-retrieval",
+   "agentic-search",
+   "context-management"
+  ],
+  "trending": [
+   [
+    "2026-12-29",
+    6,
+    273
+   ]
+  ]
+ },
  "jackwener/OpenCLI": {
   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
   "first_seen": "2026-12-07",
-  "homepage": "https://opencli.info/",
+  "homepage": "https://opencli.build/",
   "language": "JavaScript",
   "last_seen": "2026-12-08",
   "stars_first": 32012,
@@ -4751,7 +4807,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-29",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -4800,6 +4856,11 @@
     "2026-12-20",
     5,
     1170
+   ],
+   [
+    "2026-12-29",
+    8,
+    1073
    ]
   ]
  },
@@ -5851,6 +5912,29 @@
    ]
   ]
  },
+ "pbakaus/impeccable": {
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "first_seen": "2026-12-29",
+  "homepage": "https://impeccable.style",
+  "language": "Rust",
+  "last_seen": "2026-12-29",
+  "stars_first": 132492,
+  "status": "actief",
+  "topics": [
+   "agent-skills",
+   "ai",
+   "anti-slop",
+   "design",
+   "slop"
+  ],
+  "trending": [
+   [
+    "2026-12-29",
+    9,
+    528
+   ]
+  ]
+ },
  "php/php-src": {
   "description": "The PHP Interpreter",
   "first_seen": "2026-12-19",
@@ -6371,6 +6455,32 @@
    ]
   ]
  },
+ "shinyobjectz/raea": {
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+  "first_seen": "2026-12-29",
+  "homepage": "https://raea.io",
+  "language": "TypeScript",
+  "last_seen": "2026-12-29",
+  "stars_first": 7080,
+  "status": "actief",
+  "topics": [
+   "agent-skills",
+   "bevy",
+   "claude-code",
+   "game-engine",
+   "gpu",
+   "motion-graphics",
+   "react",
+   "rust"
+  ],
+  "trending": [
+   [
+    "2026-12-29",
+    5,
+    222
+   ]
+  ]
+ },
  "shiyu-coder/Kronos": {
   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
   "first_seen": "2026-12-13",
@@ -6624,7 +6734,7 @@
   "first_seen": "2026-12-28",
   "homepage": "https://thisnick.github.io/agent-wechat/",
   "language": "Rust",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "stars_first": 2914,
   "status": "actief",
   "topics": [],
@@ -6633,6 +6743,11 @@
     "2026-12-28",
     3,
     1183
+   ],
+   [
+    "2026-12-29",
+    4,
+    1875
    ]
   ]
  },

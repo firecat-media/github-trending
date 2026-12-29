@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-29",
+ "fetched_at": "2026-12-29T13:20+01:00",
+ "items": [
+  {
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "forks": 996,
+   "language": "Python",
+   "rank": 1,
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 12054,
+   "stars_today": 2028
+  },
+  {
+   "description": "Autonomous Hacking Agent for Red Team",
+   "forks": 5173,
+   "language": "Python",
+   "rank": 2,
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 29301,
+   "stars_today": 2514
+  },
+  {
+   "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "forks": 3025,
+   "language": "Python",
+   "rank": 3,
+   "repo": "Thysrael/Horizon",
+   "stars": 23277,
+   "stars_today": 1223
+  },
+  {
+   "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "forks": 2009,
+   "language": "Rust",
+   "rank": 4,
+   "repo": "thisnick/agent-wechat",
+   "stars": 4733,
+   "stars_today": 1875
+  },
+  {
+   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+   "forks": 565,
+   "language": "TypeScript",
+   "rank": 5,
+   "repo": "shinyobjectz/raea",
+   "stars": 7078,
+   "stars_today": 222
+  },
+  {
+   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "forks": 11825,
+   "language": "Go",
+   "rank": 6,
+   "repo": "infiniflow/ragflow",
+   "stars": 96396,
+   "stars_today": 273
+  },
+  {
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "forks": 11647,
+   "language": "Python",
+   "rank": 7,
+   "repo": "Panniantong/Agent-Reach",
+   "stars": 129573,
+   "stars_today": 1682
+  },
+  {
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "forks": 30484,
+   "language": "Shell",
+   "rank": 8,
+   "repo": "mattpocock/skills",
+   "stars": 360062,
+   "stars_today": 1073
+  },
+  {
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "forks": 8127,
+   "language": "Rust",
+   "rank": 9,
+   "repo": "pbakaus/impeccable",
+   "stars": 132491,
+   "stars_today": 528
+  },
+  {
+   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "forks": 1629,
+   "language": "JavaScript",
+   "rank": 10,
+   "repo": "HeyPuter/everything",
+   "stars": 16443,
+   "stars_today": 2380
+  },
+  {
+   "description": "The agent that grows with you",
+   "forks": 63750,
+   "language": "Python",
+   "rank": 11,
+   "repo": "NousResearch/hermes-agent",
+   "stars": 277158,
+   "stars_today": 365
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
