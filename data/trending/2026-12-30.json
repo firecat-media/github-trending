@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-30",
+ "fetched_at": "2026-12-30T12:46+01:00",
+ "items": [
+  {
+   "description": "Cursor plugin specification and official plugins",
+   "forks": 3354,
+   "language": "TypeScript",
+   "rank": 1,
+   "repo": "cursor/plugins",
+   "stars": 31568,
+   "stars_today": 2631
+  },
+  {
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "forks": 1148,
+   "language": "Python",
+   "rank": 2,
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 14242,
+   "stars_today": 2086
+  },
+  {
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "forks": 30594,
+   "language": "Shell",
+   "rank": 3,
+   "repo": "mattpocock/skills",
+   "stars": 361670,
+   "stars_today": 1134
+  },
+  {
+   "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "forks": 5250,
+   "language": "Python",
+   "rank": 4,
+   "repo": "OpenBMB/VoxCPM",
+   "stars": 46333,
+   "stars_today": 864
+  },
+  {
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "forks": 8174,
+   "language": "Rust",
+   "rank": 5,
+   "repo": "pbakaus/impeccable",
+   "stars": 133499,
+   "stars_today": 561
+  },
+  {
+   "description": "Autonomous Hacking Agent for Red Team",
+   "forks": 5486,
+   "language": "Python",
+   "rank": 6,
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 31250,
+   "stars_today": 2508
+  },
+  {
+   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "forks": 11888,
+   "language": "Go",
+   "rank": 7,
+   "repo": "infiniflow/ragflow",
+   "stars": 96987,
+   "stars_today": 280
+  },
+  {
+   "description": "Paused. Updates: thisnick.me/updates",
+   "forks": 2285,
+   "language": "HTML",
+   "rank": 8,
+   "repo": "thisnick/agent-wechat",
+   "stars": 5692,
+   "stars_today": 1877
+  },
+  {
+   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "forks": 10444,
+   "language": "JavaScript",
+   "rank": 9,
+   "repo": "coreyhaines31/marketingskills",
+   "stars": 69575,
+   "stars_today": 375
+  },
+  {
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "forks": 7207,
+   "language": "Python",
+   "rank": 10,
+   "repo": "opendatalab/MinerU",
+   "stars": 89270,
+   "stars_today": 1025
+  },
+  {
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "forks": 11780,
+   "language": "TypeScript",
+   "rank": 11,
+   "repo": "firecrawl/firecrawl",
+   "stars": 225765,
+   "stars_today": 504
+  },
+  {
+   "description": "An agentic skills framework & software development methodology that works.",
+   "forks": 30645,
+   "language": "Shell",
+   "rank": 12,
+   "repo": "obra/superpowers",
+   "stars": 345810,
+   "stars_today": 584
+  },
+  {
+   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "forks": 411,
+   "language": "Rust",
+   "rank": 13,
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 5088,
+   "stars_today": 541
+  },
+  {
+   "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "forks": 401,
+   "language": "Python",
+   "rank": 14,
+   "repo": "yushui2022/Moltskin-Browser",
+   "stars": 2513,
+   "stars_today": 480
+  },
+  {
+   "description": "The agent that grows with you",
+   "forks": 63887,
+   "language": "Python",
+   "rank": 15,
+   "repo": "NousResearch/hermes-agent",
+   "stars": 277859,
+   "stars_today": 390
+  },
+  {
+   "description": "LIST OF ALL MY JAILBREAKS",
+   "forks": 6686,
+   "language": null,
+   "rank": 16,
+   "repo": "togg53192-cmd/jailbreaks",
+   "stars": 32217,
+   "stars_today": 1158
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}

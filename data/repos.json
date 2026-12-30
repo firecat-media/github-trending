@@ -3,7 +3,7 @@
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "first_seen": "2026-12-25",
   "language": "Python",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "stars_first": 7164,
   "status": "actief",
   "topics": [
@@ -41,6 +41,11 @@
     "2026-12-29",
     1,
     2028
+   ],
+   [
+    "2026-12-30",
+    2,
+    2086
    ]
   ]
  },
@@ -252,7 +257,7 @@
   "first_seen": "2026-12-07",
   "homepage": "https://decepticon.red",
   "language": "Python",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "stars_first": 8290,
   "status": "actief",
   "topics": [
@@ -305,6 +310,11 @@
     "2026-12-29",
     2,
     2514
+   ],
+   [
+    "2026-12-30",
+    6,
+    2508
    ]
   ]
  },
@@ -1261,7 +1271,7 @@
   "first_seen": "2026-12-10",
   "homepage": "https://hermesagent.com",
   "language": "Python",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "stars_first": 270116,
   "status": "actief",
   "topics": [
@@ -1304,6 +1314,37 @@
     "2026-12-29",
     11,
     365
+   ],
+   [
+    "2026-12-30",
+    15,
+    390
+   ]
+  ]
+ },
+ "OpenBMB/VoxCPM": {
+  "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+  "first_seen": "2026-12-30",
+  "homepage": "https://voxcpm.com",
+  "language": "Python",
+  "last_seen": "2026-12-30",
+  "stars_first": 46333,
+  "status": "actief",
+  "topics": [
+   "audio",
+   "deeplearning",
+   "minicpm",
+   "python",
+   "pytorch",
+   "speech",
+   "speech-synthesis",
+   "text-to-speech"
+  ],
+  "trending": [
+   [
+    "2026-12-30",
+    4,
+    864
    ]
   ]
  },
@@ -2783,11 +2824,37 @@
    ]
   ]
  },
+ "coreyhaines31/marketingskills": {
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "first_seen": "2026-12-30",
+  "homepage": "https://marketing-skills.com",
+  "language": "JavaScript",
+  "last_seen": "2026-12-30",
+  "stars_first": 69575,
+  "status": "actief",
+  "topics": [
+   "claude",
+   "codex",
+   "marketing",
+   "agent-skills",
+   "ai-agents",
+   "ai-seo",
+   "claude-code",
+   "claude-code-plugin"
+  ],
+  "trending": [
+   [
+    "2026-12-30",
+    9,
+    375
+   ]
+  ]
+ },
  "cursor/plugins": {
   "description": "Cursor plugin specification and official plugins",
   "first_seen": "2026-11-17",
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-30",
   "stars_first": 16751,
   "status": "actief",
   "topics": [],
@@ -2881,6 +2948,11 @@
     "2026-12-05",
     8,
     276
+   ],
+   [
+    "2026-12-30",
+    1,
+    2631
    ]
   ]
  },
@@ -3336,7 +3408,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://firecrawl.dev",
   "language": "TypeScript",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-30",
   "stars_first": 203595,
   "status": "actief",
   "topics": [
@@ -3424,6 +3496,11 @@
     "2026-12-04",
     6,
     966
+   ],
+   [
+    "2026-12-30",
+    11,
+    504
    ]
   ]
  },
@@ -4267,7 +4344,7 @@
   "first_seen": "2026-12-29",
   "homepage": "https://ragflow.io",
   "language": "Go",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "stars_first": 96398,
   "status": "actief",
   "topics": [
@@ -4285,6 +4362,11 @@
     "2026-12-29",
     6,
     273
+   ],
+   [
+    "2026-12-30",
+    7,
+    280
    ]
   ]
  },
@@ -4807,7 +4889,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -4861,6 +4943,11 @@
     "2026-12-29",
     8,
     1073
+   ],
+   [
+    "2026-12-30",
+    3,
+    1134
    ]
   ]
  },
@@ -5498,7 +5585,7 @@
   "description": "An agentic skills framework & software development methodology that works.",
   "first_seen": "2026-11-17",
   "language": "Shell",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-30",
   "stars_first": 318985,
   "status": "actief",
   "topics": [
@@ -5611,6 +5698,11 @@
     "2026-12-19",
     8,
     712
+   ],
+   [
+    "2026-12-30",
+    12,
+    584
    ]
   ]
  },
@@ -5744,7 +5836,7 @@
   "first_seen": "2026-12-26",
   "homepage": "https://opendatalab.github.io/MinerU/",
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "stars_first": 85755,
   "status": "actief",
   "topics": [
@@ -5772,6 +5864,11 @@
     "2026-12-28",
     9,
     1076
+   ],
+   [
+    "2026-12-30",
+    10,
+    1025
    ]
   ]
  },
@@ -5917,7 +6014,7 @@
   "first_seen": "2026-12-29",
   "homepage": "https://impeccable.style",
   "language": "Rust",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "stars_first": 132492,
   "status": "actief",
   "topics": [
@@ -5932,6 +6029,11 @@
     "2026-12-29",
     9,
     528
+   ],
+   [
+    "2026-12-30",
+    5,
+    561
    ]
   ]
  },
@@ -5949,6 +6051,32 @@
     "2026-12-19",
     4,
     24
+   ]
+  ]
+ },
+ "physicsdolphin/nv-uefi-unlocker": {
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "first_seen": "2026-12-30",
+  "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+  "language": "Rust",
+  "last_seen": "2026-12-30",
+  "stars_first": 5088,
+  "status": "actief",
+  "topics": [
+   "ada",
+   "ampere",
+   "gpu-unlock",
+   "nv-uefi-unlocker",
+   "nvidia-gpu",
+   "rebar",
+   "tensor",
+   "tpc"
+  ],
+  "trending": [
+   [
+    "2026-12-30",
+    13,
+    541
    ]
   ]
  },
@@ -6458,7 +6586,7 @@
  "shinyobjectz/raea": {
   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
   "first_seen": "2026-12-29",
-  "homepage": "https://raea.io",
+  "homepage": "https://renderanything.ai",
   "language": "TypeScript",
   "last_seen": "2026-12-29",
   "stars_first": 7080,
@@ -6730,11 +6858,11 @@
   ]
  },
  "thisnick/agent-wechat": {
-  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "description": "Paused. Updates: thisnick.me/updates",
   "first_seen": "2026-12-28",
-  "homepage": "https://thisnick.github.io/agent-wechat/",
-  "language": "Rust",
-  "last_seen": "2026-12-29",
+  "homepage": "https://thisnick.me/updates/?from=github",
+  "language": "HTML",
+  "last_seen": "2026-12-30",
   "stars_first": 2914,
   "status": "actief",
   "topics": [],
@@ -6748,6 +6876,11 @@
     "2026-12-29",
     4,
     1875
+   ],
+   [
+    "2026-12-30",
+    8,
+    1877
    ]
   ]
  },
@@ -6844,6 +6977,22 @@
     "2026-12-04",
     14,
     446
+   ]
+  ]
+ },
+ "togg53192-cmd/jailbreaks": {
+  "description": "LIST OF ALL MY JAILBREAKS",
+  "first_seen": "2026-12-30",
+  "language": null,
+  "last_seen": "2026-12-30",
+  "stars_first": 32217,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2026-12-30",
+    16,
+    1158
    ]
   ]
  },
@@ -7269,6 +7418,32 @@
     "2026-12-11",
     15,
     531
+   ]
+  ]
+ },
+ "yushui2022/Moltskin-Browser": {
+  "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "first_seen": "2026-12-30",
+  "homepage": "https://moltskin.org/zh/",
+  "language": "Python",
+  "last_seen": "2026-12-30",
+  "stars_first": 2513,
+  "status": "actief",
+  "topics": [
+   "ai-agent",
+   "fingerprint-browser",
+   "anti-detect-browser",
+   "browser-automation",
+   "claude-code",
+   "mcp",
+   "multi-profile",
+   "mcp-server"
+  ],
+  "trending": [
+   [
+    "2026-12-30",
+    14,
+    480
    ]
   ]
  },
