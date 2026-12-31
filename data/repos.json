@@ -3,7 +3,7 @@
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "first_seen": "2026-12-25",
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "stars_first": 7164,
   "status": "actief",
   "topics": [
@@ -46,6 +46,11 @@
     "2026-12-30",
     2,
     2086
+   ],
+   [
+    "2026-12-31",
+    1,
+    1251
    ]
   ]
  },
@@ -909,7 +914,7 @@
   "first_seen": "2026-12-13",
   "homepage": "https://keygraph.io/",
   "language": "TypeScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-31",
   "stars_first": 53280,
   "status": "actief",
   "topics": [
@@ -932,6 +937,11 @@
     "2026-12-14",
     9,
     672
+   ],
+   [
+    "2026-12-31",
+    3,
+    178
    ]
   ]
  },
@@ -1319,6 +1329,27 @@
     "2026-12-30",
     15,
     390
+   ]
+  ]
+ },
+ "OpenBMB/MiniCPM-o": {
+  "description": "See, listen, and speak while thinking and acting.",
+  "first_seen": "2026-12-31",
+  "language": "Python",
+  "last_seen": "2026-12-31",
+  "stars_first": 27853,
+  "status": "actief",
+  "topics": [
+   "minicpm",
+   "minicpm-v",
+   "multi-modal",
+   "minicpm-o"
+  ],
+  "trending": [
+   [
+    "2026-12-31",
+    11,
+    208
    ]
   ]
  },
@@ -2609,6 +2640,32 @@
    ]
   ]
  },
+ "bytedance/deer-flow": {
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "first_seen": "2026-12-31",
+  "homepage": "https://deerflow.tech",
+  "language": "Python",
+  "last_seen": "2026-12-31",
+  "stars_first": 88018,
+  "status": "actief",
+  "topics": [
+   "agent",
+   "agentic",
+   "agentic-framework",
+   "agentic-workflow",
+   "ai",
+   "ai-agents",
+   "deep-research",
+   "langchain"
+  ],
+  "trending": [
+   [
+    "2026-12-31",
+    9,
+    329
+   ]
+  ]
+ },
  "cathrynlavery/diagram-design": {
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "first_seen": "2026-11-19",
@@ -3408,7 +3465,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://firecrawl.dev",
   "language": "TypeScript",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "stars_first": 203595,
   "status": "actief",
   "topics": [
@@ -3501,6 +3558,11 @@
     "2026-12-30",
     11,
     504
+   ],
+   [
+    "2026-12-31",
+    6,
+    1192
    ]
   ]
  },
@@ -4147,6 +4209,32 @@
     "2026-12-24",
     9,
     864
+   ]
+  ]
+ },
+ "hatchet-dev/hatchet": {
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "first_seen": "2026-12-31",
+  "homepage": "https://hatchet.run",
+  "language": "Go",
+  "last_seen": "2026-12-31",
+  "stars_first": 8601,
+  "status": "actief",
+  "topics": [
+   "event-driven",
+   "golang",
+   "workflow-engine",
+   "distributed",
+   "distributed-systems",
+   "fastapi",
+   "nodejs",
+   "python"
+  ],
+  "trending": [
+   [
+    "2026-12-31",
+    8,
+    22
    ]
   ]
  },
@@ -4889,7 +4977,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -4948,6 +5036,11 @@
     "2026-12-30",
     3,
     1134
+   ],
+   [
+    "2026-12-31",
+    2,
+    1482
    ]
   ]
  },
@@ -5836,7 +5929,7 @@
   "first_seen": "2026-12-26",
   "homepage": "https://opendatalab.github.io/MinerU/",
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "stars_first": 85755,
   "status": "actief",
   "topics": [
@@ -5869,6 +5962,11 @@
     "2026-12-30",
     10,
     1025
+   ],
+   [
+    "2026-12-31",
+    4,
+    971
    ]
   ]
  },
@@ -6055,11 +6153,11 @@
   ]
  },
  "physicsdolphin/nv-uefi-unlocker": {
-  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
   "first_seen": "2026-12-30",
   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
   "language": "Rust",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "stars_first": 5088,
   "status": "actief",
   "topics": [
@@ -6077,6 +6175,11 @@
     "2026-12-30",
     13,
     541
+   ],
+   [
+    "2026-12-31",
+    10,
+    1777
    ]
   ]
  },
@@ -6584,11 +6687,11 @@
   ]
  },
  "shinyobjectz/raea": {
-  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
   "first_seen": "2026-12-29",
   "homepage": "https://renderanything.ai",
   "language": "TypeScript",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "stars_first": 7080,
   "status": "actief",
   "topics": [
@@ -6606,6 +6709,11 @@
     "2026-12-29",
     5,
     222
+   ],
+   [
+    "2026-12-31",
+    7,
+    1489
    ]
   ]
  },
@@ -6694,6 +6802,32 @@
     "2026-11-18",
     19,
     37
+   ]
+  ]
+ },
+ "soxoj/maigret": {
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "first_seen": "2026-12-31",
+  "homepage": "https://maigret.app/gh",
+  "language": "Python",
+  "last_seen": "2026-12-31",
+  "stars_first": 42605,
+  "status": "actief",
+  "topics": [
+   "osint",
+   "social-network",
+   "identification",
+   "socmint",
+   "sherlock",
+   "investigation",
+   "python",
+   "python3"
+  ],
+  "trending": [
+   [
+    "2026-12-31",
+    5,
+    134
    ]
   ]
  },
