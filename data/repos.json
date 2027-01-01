@@ -120,7 +120,7 @@
   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "first_seen": "2026-12-13",
   "language": "Rust",
-  "last_seen": "2026-12-14",
+  "last_seen": "2027-01-01",
   "stars_first": 40104,
   "status": "actief",
   "topics": [
@@ -141,6 +141,11 @@
     "2026-12-14",
     8,
     553
+   ],
+   [
+    "2027-01-01",
+    5,
+    37
    ]
   ]
  },
@@ -416,6 +421,32 @@
     "2026-12-12",
     8,
     223
+   ]
+  ]
+ },
+ "DavidHDev/react-bits": {
+  "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+  "first_seen": "2027-01-01",
+  "homepage": "https://reactbits.dev",
+  "language": "JavaScript",
+  "last_seen": "2027-01-01",
+  "stars_first": 56149,
+  "status": "actief",
+  "topics": [
+   "animations",
+   "components",
+   "components-library",
+   "components-react",
+   "javascript",
+   "react",
+   "reactjs",
+   "web"
+  ],
+  "trending": [
+   [
+    "2027-01-01",
+    15,
+    374
    ]
   ]
  },
@@ -914,7 +945,7 @@
   "first_seen": "2026-12-13",
   "homepage": "https://keygraph.io/",
   "language": "TypeScript",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 53280,
   "status": "actief",
   "topics": [
@@ -942,6 +973,31 @@
     "2026-12-31",
     3,
     178
+   ],
+   [
+    "2027-01-01",
+    7,
+    450
+   ]
+  ]
+ },
+ "LadybirdBrowser/ladybird": {
+  "description": "Truly independent web browser",
+  "first_seen": "2027-01-01",
+  "homepage": "https://ladybird.org",
+  "language": "Rust",
+  "last_seen": "2027-01-01",
+  "stars_first": 73412,
+  "status": "actief",
+  "topics": [
+   "browser",
+   "browser-engine"
+  ],
+  "trending": [
+   [
+    "2027-01-01",
+    10,
+    303
    ]
   ]
  },
@@ -1126,11 +1182,11 @@
   ]
  },
  "NVIDIA/SkillEvaluator": {
-  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
   "first_seen": "2026-11-16",
   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
   "language": "Python",
-  "last_seen": "2026-11-18",
+  "last_seen": "2027-01-01",
   "stars_first": 2227,
   "status": "actief",
   "topics": [
@@ -1153,6 +1209,11 @@
     "2026-11-18",
     6,
     869
+   ],
+   [
+    "2027-01-01",
+    14,
+    153
    ]
   ]
  },
@@ -1336,7 +1397,7 @@
   "description": "See, listen, and speak while thinking and acting.",
   "first_seen": "2026-12-31",
   "language": "Python",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 27853,
   "status": "actief",
   "topics": [
@@ -1350,6 +1411,11 @@
     "2026-12-31",
     11,
     208
+   ],
+   [
+    "2027-01-01",
+    6,
+    365
    ]
   ]
  },
@@ -3465,7 +3531,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://firecrawl.dev",
   "language": "TypeScript",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 203595,
   "status": "actief",
   "topics": [
@@ -3563,6 +3629,11 @@
     "2026-12-31",
     6,
     1192
+   ],
+   [
+    "2027-01-01",
+    3,
+    912
    ]
   ]
  },
@@ -4112,6 +4183,31 @@
    ]
   ]
  },
+ "google/osv-scanner": {
+  "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "first_seen": "2027-01-01",
+  "homepage": "https://google.github.io/osv-scanner/",
+  "language": "Go",
+  "last_seen": "2027-01-01",
+  "stars_first": 12403,
+  "status": "actief",
+  "topics": [
+   "scanner",
+   "security-audit",
+   "security-tools",
+   "vulnerability-scanner",
+   "osv",
+   "osv-scanner",
+   "osv-schema"
+  ],
+  "trending": [
+   [
+    "2027-01-01",
+    9,
+    358
+   ]
+  ]
+ },
  "google/skills": {
   "description": "Agent Skills for Google products and technologies",
   "first_seen": "2026-11-07",
@@ -4217,7 +4313,7 @@
   "first_seen": "2026-12-31",
   "homepage": "https://hatchet.run",
   "language": "Go",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 8601,
   "status": "actief",
   "topics": [
@@ -4235,6 +4331,11 @@
     "2026-12-31",
     8,
     22
+   ],
+   [
+    "2027-01-01",
+    13,
+    313
    ]
   ]
  },
@@ -4398,6 +4499,31 @@
     "2026-12-17",
     8,
     1040
+   ]
+  ]
+ },
+ "huggingface/speech-to-speech": {
+  "description": "Build voice agents with open-source models",
+  "first_seen": "2027-01-01",
+  "language": "Python",
+  "last_seen": "2027-01-01",
+  "stars_first": 14462,
+  "status": "actief",
+  "topics": [
+   "ai",
+   "assistant",
+   "language-model",
+   "machine-learning",
+   "python",
+   "speech",
+   "speech-synthesis",
+   "speech-to-text"
+  ],
+  "trending": [
+   [
+    "2027-01-01",
+    12,
+    258
    ]
   ]
  },
@@ -4977,7 +5103,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -5041,6 +5167,11 @@
     "2026-12-31",
     2,
     1482
+   ],
+   [
+    "2027-01-01",
+    2,
+    1052
    ]
   ]
  },
@@ -5898,7 +6029,7 @@
   "language": "Python",
   "last_seen": "2026-12-14",
   "stars_first": 29800,
-  "status": "actief",
+  "status": "gearchiveerd",
   "topics": [],
   "trending": [
    [
@@ -6157,7 +6288,7 @@
   "first_seen": "2026-12-30",
   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
   "language": "Rust",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 5088,
   "status": "actief",
   "topics": [
@@ -6180,6 +6311,11 @@
     "2026-12-31",
     10,
     1777
+   ],
+   [
+    "2027-01-01",
+    1,
+    1568
    ]
   ]
  },
@@ -6810,7 +6946,7 @@
   "first_seen": "2026-12-31",
   "homepage": "https://maigret.app/gh",
   "language": "Python",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "stars_first": 42605,
   "status": "actief",
   "topics": [
@@ -6828,6 +6964,11 @@
     "2026-12-31",
     5,
     134
+   ],
+   [
+    "2027-01-01",
+    8,
+    683
    ]
   ]
  },
@@ -6885,6 +7026,32 @@
     "2026-11-18",
     11,
     694
+   ]
+  ]
+ },
+ "t8y2/motty": {
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+  "first_seen": "2027-01-01",
+  "homepage": "https://motty.page",
+  "language": "Go",
+  "last_seen": "2027-01-01",
+  "stars_first": 6596,
+  "status": "actief",
+  "topics": [
+   "golang",
+   "native",
+   "rdp",
+   "sftp",
+   "ssh",
+   "terminal",
+   "vnc",
+   "ai-assistant"
+  ],
+  "trending": [
+   [
+    "2027-01-01",
+    4,
+    271
    ]
   ]
  },
@@ -7297,11 +7464,11 @@
   ]
  },
  "unslothai/unsloth": {
-  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
   "first_seen": "2026-12-05",
   "homepage": "https://unsloth.ai",
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2027-01-01",
   "stars_first": 80983,
   "status": "actief",
   "topics": [
@@ -7339,6 +7506,11 @@
     "2026-12-09",
     4,
     344
+   ],
+   [
+    "2027-01-01",
+    11,
+    336
    ]
   ]
  },
