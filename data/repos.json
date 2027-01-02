@@ -2,6 +2,7 @@
  "0x0funky/agent-sprite-forge": {
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "first_seen": "2026-12-25",
+  "homepage": "https://asf.suixu.ai",
   "language": "Python",
   "last_seen": "2026-12-31",
   "stars_first": 7164,
@@ -120,7 +121,7 @@
   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "first_seen": "2026-12-13",
   "language": "Rust",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 40104,
   "status": "actief",
   "topics": [
@@ -146,6 +147,11 @@
     "2027-01-01",
     5,
     37
+   ],
+   [
+    "2027-01-02",
+    9,
+    45
    ]
   ]
  },
@@ -986,7 +992,7 @@
   "first_seen": "2027-01-01",
   "homepage": "https://ladybird.org",
   "language": "Rust",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 73412,
   "status": "actief",
   "topics": [
@@ -998,6 +1004,11 @@
     "2027-01-01",
     10,
     303
+   ],
+   [
+    "2027-01-02",
+    8,
+    161
    ]
   ]
  },
@@ -1186,7 +1197,7 @@
   "first_seen": "2026-11-16",
   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 2227,
   "status": "actief",
   "topics": [
@@ -1214,6 +1225,11 @@
     "2027-01-01",
     14,
     153
+   ],
+   [
+    "2027-01-02",
+    3,
+    177
    ]
   ]
  },
@@ -2276,6 +2292,32 @@
     "2026-12-08",
     21,
     241
+   ]
+  ]
+ },
+ "anefzaoui/misterdownloadmanager": {
+  "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+  "first_seen": "2027-01-02",
+  "homepage": "https://misterdownloadmanager.com",
+  "language": "Rust",
+  "last_seen": "2027-01-02",
+  "stars_first": 29211,
+  "status": "actief",
+  "topics": [
+   "download-accelerator",
+   "download-manager",
+   "egui",
+   "idm-alternative",
+   "magnet",
+   "rust",
+   "torrent-client",
+   "video-downloader"
+  ],
+  "trending": [
+   [
+    "2027-01-02",
+    10,
+    383
    ]
   ]
  },
@@ -3531,7 +3573,7 @@
   "first_seen": "2026-11-19",
   "homepage": "https://firecrawl.dev",
   "language": "TypeScript",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 203595,
   "status": "actief",
   "topics": [
@@ -3634,6 +3676,11 @@
     "2027-01-01",
     3,
     912
+   ],
+   [
+    "2027-01-02",
+    4,
+    909
    ]
   ]
  },
@@ -4313,7 +4360,7 @@
   "first_seen": "2026-12-31",
   "homepage": "https://hatchet.run",
   "language": "Go",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 8601,
   "status": "actief",
   "topics": [
@@ -4336,6 +4383,11 @@
     "2027-01-01",
     13,
     313
+   ],
+   [
+    "2027-01-02",
+    5,
+    309
    ]
   ]
  },
@@ -5103,7 +5155,7 @@
   "first_seen": "2026-11-07",
   "homepage": "https://aihero.dev/skills",
   "language": "Shell",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 317541,
   "status": "actief",
   "topics": [],
@@ -5172,6 +5224,11 @@
     "2027-01-01",
     2,
     1052
+   ],
+   [
+    "2027-01-02",
+    6,
+    1051
    ]
   ]
  },
@@ -5463,6 +5520,31 @@
     "2026-12-25",
     5,
     95
+   ]
+  ]
+ },
+ "monicahq/monica": {
+  "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+  "first_seen": "2027-01-02",
+  "homepage": "https://www.monicahq.com",
+  "language": "PHP",
+  "last_seen": "2027-01-02",
+  "stars_first": 26594,
+  "status": "actief",
+  "topics": [
+   "laravel",
+   "crm",
+   "friends",
+   "family",
+   "social",
+   "prm",
+   "php"
+  ],
+  "trending": [
+   [
+    "2027-01-02",
+    13,
+    149
    ]
   ]
  },
@@ -6284,11 +6366,11 @@
   ]
  },
  "physicsdolphin/nv-uefi-unlocker": {
-  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
   "first_seen": "2026-12-30",
   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
   "language": "Rust",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 5088,
   "status": "actief",
   "topics": [
@@ -6316,6 +6398,11 @@
     "2027-01-01",
     1,
     1568
+   ],
+   [
+    "2027-01-02",
+    1,
+    1564
    ]
   ]
  },
@@ -6827,7 +6914,7 @@
   "first_seen": "2026-12-29",
   "homepage": "https://renderanything.ai",
   "language": "TypeScript",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-02",
   "stars_first": 7080,
   "status": "actief",
   "topics": [
@@ -6850,6 +6937,11 @@
     "2026-12-31",
     7,
     1489
+   ],
+   [
+    "2027-01-02",
+    7,
+    1014
    ]
   ]
  },
@@ -6946,7 +7038,7 @@
   "first_seen": "2026-12-31",
   "homepage": "https://maigret.app/gh",
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 42605,
   "status": "actief",
   "topics": [
@@ -6969,6 +7061,11 @@
     "2027-01-01",
     8,
     683
+   ],
+   [
+    "2027-01-02",
+    2,
+    684
    ]
   ]
  },
@@ -6995,6 +7092,39 @@
     "2026-12-24",
     6,
     3007
+   ]
+  ]
+ },
+ "stanfordnlp/dspy": {
+  "description": "DSPy: The framework for programming—not prompting—language models",
+  "first_seen": "2027-01-02",
+  "homepage": "https://dspy.ai",
+  "language": "Python",
+  "last_seen": "2027-01-02",
+  "stars_first": 40209,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2027-01-02",
+    12,
+    50
+   ]
+  ]
+ },
+ "storytold/craft-anything": {
+  "description": "Craft Anything: understand how any software works, and craft your own.",
+  "first_seen": "2027-01-02",
+  "language": "Rust",
+  "last_seen": "2027-01-02",
+  "stars_first": 58805,
+  "status": "actief",
+  "topics": [],
+  "trending": [
+   [
+    "2027-01-02",
+    11,
+    848
    ]
   ]
  },
@@ -7034,7 +7164,7 @@
   "first_seen": "2027-01-01",
   "homepage": "https://motty.page",
   "language": "Go",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 6596,
   "status": "actief",
   "topics": [
@@ -7052,6 +7182,11 @@
     "2027-01-01",
     4,
     271
+   ],
+   [
+    "2027-01-02",
+    14,
+    124
    ]
   ]
  },
@@ -7368,7 +7503,7 @@
    "codex",
    "opencode",
    "deepseek-harness",
-   "dsh-plugin"
+   "coding-agents"
   ],
   "trending": [
    [
@@ -7468,7 +7603,7 @@
   "first_seen": "2026-12-05",
   "homepage": "https://unsloth.ai",
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "stars_first": 80983,
   "status": "actief",
   "topics": [
@@ -7511,6 +7646,11 @@
     "2027-01-01",
     11,
     336
+   ],
+   [
+    "2027-01-02",
+    15,
+    200
    ]
   ]
  },

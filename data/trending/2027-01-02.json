@@ -1,0 +1,142 @@
+{
+ "date": "2027-01-02",
+ "fetched_at": "2027-01-02T12:20+01:00",
+ "items": [
+  {
+   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+   "forks": 685,
+   "language": "Rust",
+   "rank": 1,
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 10325,
+   "stars_today": 1564
+  },
+  {
+   "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "forks": 3649,
+   "language": "Python",
+   "rank": 2,
+   "repo": "soxoj/maigret",
+   "stars": 44071,
+   "stars_today": 684
+  },
+  {
+   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "forks": 535,
+   "language": "Python",
+   "rank": 3,
+   "repo": "NVIDIA/SkillEvaluator",
+   "stars": 6172,
+   "stars_today": 177
+  },
+  {
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "forks": 11951,
+   "language": "TypeScript",
+   "rank": 4,
+   "repo": "firecrawl/firecrawl",
+   "stars": 228819,
+   "stars_today": 909
+  },
+  {
+   "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "forks": 631,
+   "language": "Go",
+   "rank": 5,
+   "repo": "hatchet-dev/hatchet",
+   "stars": 9287,
+   "stars_today": 309
+  },
+  {
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "forks": 30893,
+   "language": "Shell",
+   "rank": 6,
+   "repo": "mattpocock/skills",
+   "stars": 365503,
+   "stars_today": 1051
+  },
+  {
+   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "forks": 745,
+   "language": "TypeScript",
+   "rank": 7,
+   "repo": "shinyobjectz/raea",
+   "stars": 10492,
+   "stars_today": 1014
+  },
+  {
+   "description": "Truly independent web browser",
+   "forks": 3565,
+   "language": "Rust",
+   "rank": 8,
+   "repo": "LadybirdBrowser/ladybird",
+   "stars": 73772,
+   "stars_today": 161
+  },
+  {
+   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "forks": 2819,
+   "language": "Rust",
+   "rank": 9,
+   "repo": "AlexsJones/llmfit",
+   "stars": 42637,
+   "stars_today": 45
+  },
+  {
+   "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "forks": 2364,
+   "language": "Rust",
+   "rank": 10,
+   "repo": "anefzaoui/misterdownloadmanager",
+   "stars": 29211,
+   "stars_today": 383
+  },
+  {
+   "description": "Craft Anything: understand how any software works, and craft your own.",
+   "forks": 11367,
+   "language": "Rust",
+   "rank": 11,
+   "repo": "storytold/craft-anything",
+   "stars": 58805,
+   "stars_today": 848
+  },
+  {
+   "description": "DSPy: The framework for programming—not prompting—language models",
+   "forks": 3730,
+   "language": "Python",
+   "rank": 12,
+   "repo": "stanfordnlp/dspy",
+   "stars": 40209,
+   "stars_today": 50
+  },
+  {
+   "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+   "forks": 2728,
+   "language": "PHP",
+   "rank": 13,
+   "repo": "monicahq/monica",
+   "stars": 26594,
+   "stars_today": 149
+  },
+  {
+   "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "forks": 650,
+   "language": "Go",
+   "rank": 14,
+   "repo": "t8y2/motty",
+   "stars": 7204,
+   "stars_today": 124
+  },
+  {
+   "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "forks": 8145,
+   "language": "Python",
+   "rank": 15,
+   "repo": "unslothai/unsloth",
+   "stars": 86766,
+   "stars_today": 200
+  }
+ ],
+ "source": "https://github.com/trending?since=daily"
+}
